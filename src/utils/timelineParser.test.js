@@ -183,3 +183,20 @@ describe('iOS Location History activities', () => {
     expect(parseTimeline([activity({ distanceMeters: '0' })]).paths[0].distance).toBe(0);
   });
 });
+
+describe('parseTimeline with phone exports that hold only raw signals', () => {
+  it('turns rawSignals positions into raw location records', () => {
+    const { points } = parseTimeline({
+      semanticSegments: [],
+      rawSignals: [
+        { position: { LatLng: '48.8566°, 2.3522°', accuracyMeters: 15, timestamp: '2024-06-15T09:05:00.000+02:00' } },
+        { wifiScan: { deliveryTime: '2024-06-15T09:06:00.000+02:00' } },
+        { position: { LatLng: 'not a point', timestamp: '2024-06-15T09:07:00.000+02:00' } },
+      ],
+    });
+
+    expect(points).toEqual([
+      expect.objectContaining({ type: 'location_record', lat: 48.8566, lng: 2.3522, timestamp: '2024-06-15T09:05:00.000+02:00' }),
+    ]);
+  });
+});
