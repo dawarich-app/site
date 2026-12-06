@@ -3,8 +3,6 @@
     "lite": {
       "name": "Lite",
       "tagline": "适合轻度记录用户的私密 Google Timeline 替代方案。",
-      "period": "/年",
-      "perMonth": "{price}/月",
       "perDay": "{price}/天",
       "cta": "免费试用 Lite",
       "footnote": "仅限年付 · 随时可取消",
@@ -61,9 +59,6 @@
     "pro": {
       "name": "Pro",
       "tagline": "无限历史记录、进阶可视化和完整 API 访问权限。",
-      "period": "/年",
-      "periodMonthly": "/月",
-      "perMonth": "{price}/月",
       "perDay": "{price}/天",
       "perDayMonthly": "{price}/天",
       "save": "免费用 5 个月",
@@ -122,9 +117,6 @@
     "family": {
       "name": "家庭",
       "tagline": "全家共享全部 Pro 功能，一份订阅，最多 5 人。",
-      "period": "/年",
-      "periodMonthly": "/月",
-      "perMonth": "{price}/月",
       "perDay": "{price}/天",
       "perDayMonthly": "{price}/天",
       "save": "免费用 5 个月",

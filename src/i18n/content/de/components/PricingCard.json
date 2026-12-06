@@ -2,6 +2,8 @@
   "ribbon": " AM BELIEBTESTEN",
   "comingSoon": "BALD VERFÜGBAR",
   "billedMonthly": "monatliche Abrechnung",
+  "billedYearly": "{price} jährliche Abrechnung",
+  "periodMonth": "/Monat",
   "heading": "Auf die Warteliste für den Familientarif setzen",
   "subtext": "Erfahre als Erstes vom Start – nur als Jahresabo, mit allen Pro-Funktionen.",
   "buttonLabel": "Auf die Warteliste setzen",

@@ -3,8 +3,6 @@
     "lite": {
       "name": "Lite",
       "tagline": "A private alternative to Google Timeline for casual trackers.",
-      "period": "/year",
-      "perMonth": "{price}/month",
       "perDay": "{price}/day",
       "cta": "Try Lite Free",
       "footnote": "Annual only · Cancel anytime",
@@ -61,9 +59,6 @@
     "pro": {
       "name": "Pro",
       "tagline": "Unlimited history, advanced visualizations, and full API access.",
-      "period": "/year",
-      "periodMonthly": "/month",
-      "perMonth": "{price}/month",
       "perDay": "{price}/day",
       "perDayMonthly": "{price}/day",
       "save": "5 months free",
@@ -122,9 +117,6 @@
     "family": {
       "name": "Family",
       "tagline": "Every Pro feature for the whole household — one subscription, up to 5 people.",
-      "period": "/year",
-      "periodMonthly": "/month",
-      "perMonth": "{price}/month",
       "perDay": "{price}/day",
       "perDayMonthly": "{price}/day",
       "save": "5 months free",

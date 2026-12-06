@@ -2,6 +2,8 @@
   "ribbon": " MÁS POPULAR",
   "comingSoon": "PRÓXIMAMENTE",
   "billedMonthly": "facturación mensual",
+  "billedYearly": "{price} facturación anual",
+  "periodMonth": "/mes",
   "heading": "Apúntate a la lista de espera de Familia",
   "subtext": "Entérate en cuanto se lance: solo anual, con todas las funciones Pro.",
   "buttonLabel": "Apuntarme a la lista de espera",

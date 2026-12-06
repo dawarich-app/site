@@ -2,6 +2,8 @@
   "ribbon": " LE PLUS POPULAIRE",
   "comingSoon": "BIENTÔT DISPONIBLE",
   "billedMonthly": "facturé mensuellement",
+  "billedYearly": "{price} facturé annuellement",
+  "periodMonth": "/mois",
   "heading": "Rejoignez la liste d’attente Famille",
   "subtext": "Soyez informé dès le lancement : abonnement annuel uniquement, avec toutes les fonctionnalités Pro.",
   "buttonLabel": "Rejoindre la liste d’attente",

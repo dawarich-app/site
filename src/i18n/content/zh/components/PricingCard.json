@@ -2,6 +2,8 @@
   "ribbon": " 最受欢迎",
   "comingSoon": "即将推出",
   "billedMonthly": "按月计费",
+  "billedYearly": "按年计费 {price}",
+  "periodMonth": "/月",
   "heading": "加入家庭方案候补名单",
   "subtext": "上线即刻获知：仅限年付，包含全部 Pro 功能。",
   "buttonLabel": "加入候补名单",

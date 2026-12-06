@@ -3,8 +3,6 @@
     "lite": {
       "name": "Lite",
       "tagline": "Uma alternativa privada ao Google Timeline para registros ocasionais.",
-      "period": "/ano",
-      "perMonth": "{price}/mês",
       "perDay": "{price}/dia",
       "cta": "Experimentar Lite grátis",
       "footnote": "Apenas anual · Cancele quando quiser",
@@ -61,9 +59,6 @@
     "pro": {
       "name": "Pro",
       "tagline": "Histórico ilimitado, visualizações avançadas e acesso completo à API.",
-      "period": "/ano",
-      "periodMonthly": "/mês",
-      "perMonth": "{price}/mês",
       "perDay": "{price}/dia",
       "perDayMonthly": "{price}/dia",
       "save": "5 meses grátis",
@@ -122,9 +117,6 @@
     "family": {
       "name": "Família",
       "tagline": "Todos os recursos Pro para toda a família — uma assinatura para até 5 pessoas.",
-      "period": "/ano",
-      "periodMonthly": "/mês",
-      "perMonth": "{price}/mês",
       "perDay": "{price}/dia",
       "perDayMonthly": "{price}/dia",
       "save": "5 meses grátis",
