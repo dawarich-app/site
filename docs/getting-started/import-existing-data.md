@@ -20,69 +20,88 @@ Importing process also starts reverse geocoding process for each point imported.
 
 :::
 
-One important thing is that Google Takeout might have at least 3 (three) different formats of location history data: Semantic location history, `Records.json`, and data from a mobile device. Both Semantic location history and `Records.json` can usually be found in the Google Takeout archive created on the web version of Google Takeout. Data from a mobile device can be found in the Google Takeout archive created on a mobile device and usually the file we're interested in is called `location-history.json`.
-
-To import your data, visit Imports -> New import page of your Dawarich instance. Select one or multiple files to upload and submit the form — the format of each file is detected automatically. The import process will start and you will be redirected to the Imports page. The import process will run in the background and you can ~~check the status of the import on the Imports page~~ No status indication is yet implemented.
-
+To import a file, open **My data → Imports** in Dawarich, click **New import**, choose one or more files and click **Create Import**. You don't need to tell Dawarich what the file is: the format of each file is detected automatically. The import runs in the background, and the Imports page shows its status.
 
 ![Imports](./new-import.png)
 
-## Sources of data
+## Import your Google Timeline
 
-### Google Maps app export
+Google no longer keeps your Timeline in your Google account: it lives on your phone. So you export it from the phone, then upload the file to Dawarich. It takes about five minutes.
 
-The following steps describe how to export your timeline data after the [Timeline update](https://support.google.com/maps/answer/14169818).
-If this update has not rolled out to you yet, see the *Google Takeout (legacy/outdated)* section below.
+### Step 1: Find where your Timeline is
+
+- **You see your Timeline in the Google Maps app on your phone.** This is most people. Go to [Step 2](#step-2-export-your-timeline-from-your-phone).
+- **You already have an old Google Takeout archive** with a `Location History` folder in it, downloaded before Google moved Timeline to phones. Go to [Step 2 (alternative)](#step-2-alternative-use-an-old-google-takeout-archive).
+
+Not sure? Open Google Maps on your phone, tap your profile picture, then **Your Timeline**. If your past trips are there, use Step 2.
+
+Requesting a new Google Takeout on a computer won't help: for most accounts it no longer contains Timeline data, or only a text file saying the data is encrypted.
+
+### Step 2: Export your Timeline from your phone
+
+You need Google Maps 11.106 or later on Android, or 6.93 or later on iPhone.
 
 #### Android
 
-1. Open the Settings app (the system settings app of your OS, not the settings within the Maps app)
-2. Look for the category `Location`
-3. Tap `Location services`
-4. Tap `Timeline`
-5. (if you have multiple) Select the Google account you want to export data from
-Note: If you're redirected to the `Activity Controls` page of your Google account settings, the update hasn't rolled out to you yet.
-6. Tap `Export Timeline data`
-7. Select a location in your storage. This is where your `Timeline.json` will be saved to.
+1. Open the phone's **Settings** app. This is the system settings, not the settings inside Google Maps.
+2. Tap **Location**, then **Location services**, then **Timeline**.
+3. If you have more than one Google account, choose the one whose Timeline you want.
+4. Tap **Export Timeline data**, then **Continue**.
+5. Choose a folder, for example **Downloads**, and tap **Save**. Wait for the "Export complete" notification.
 
-#### iOS
+The file is usually called `Timeline.json`.
 
-1. Open the Maps app
-2. Tap your profile picture in the top right
-3. Tap `Personal content`
-4. Tap `Export timeline data`
+If you land on the **Activity controls** page of your Google account instead, your account still uses the old Timeline: use [Google Takeout](#step-2-alternative-use-an-old-google-takeout-archive).
 
-### Google Takeout (legacy/outdated)
+#### iPhone and iPad
 
-**Important information:**
-After [Google's change to how Timeline data is stored](https://support.google.com/maps/answer/14169818), the following method **will not work** for all users where this update has been rolled out to. When trying to use Takeout, you will only receive a txt file that tells you there is encrypted data present, but no way to decrypt it. See the *Google Maps app export* section if this applies to you.
+1. Open **Google Maps**.
+2. Tap your profile picture (or initial) in the top right, then **Settings**, then **Location & Privacy**.
+3. Tap **Export Timeline data**.
+4. In the share sheet, tap **Save to Files**, choose a folder and tap **Save**.
 
-Google allows you to download your data from their services using [Google Takeout](https://takeout.google.com/settings/takeout?pli=1). Extract your Takeout archive, go to the Takeout directory, then to the Location History directory. There you will find the following files: `Records.json` and `Semantic location history` directory.
+The file is called `location-history.json`.
 
-#### Records.json
+:::tip
 
-This file contains your location history in a JSON format. This is usually a big (hundreds of MBs, up to gigabytes) file with all your location history data. Due to the size of this file, its import must be done in manual steps.
+Several years of Timeline can be a file of hundreds of megabytes. That is normal. If your connection is slow, zip the file first: Dawarich unpacks `.zip` files by itself.
 
-Select `Google records` as the source of your data and select one or more JSON files to upload. The file is usually named `Records.json`.
+:::
 
-Hit "Create Import" and your data will be imported in the background.
+### Step 2 (alternative): Use an old Google Takeout archive
 
+Use this if you downloaded your Location History with [Google Takeout](https://takeout.google.com/) before Google moved Timeline to phones.
 
-#### Semantic location history
+1. Find the archive Google gave you. It is named like `takeout-20240115T101500Z-001.zip`.
+2. If the archive contains only your location data, upload the whole `.zip` in Step 3. Dawarich finds the location files inside and skips the rest.
+3. If the archive contains all of your Google data and is too big to upload, unpack it. In `Takeout/Location History` (in newer archives `Location History (Timeline)`) you will find:
+   - `Records.json`: every point Google recorded. Often hundreds of megabytes.
+   - `Semantic Location History/<year>/<year>_<MONTH>.json`, for example `2019_MARCH.json`: your visits and trips, one file per month. You can select all of them at once.
 
-This directory contains your location history in JSON files split by months in directories named by the year.
+   Upload `Records.json`, the monthly files, or both. Skip `Settings.json` and `Timeline Edits.json`: they hold no points Dawarich can use.
 
-Select `Google Semantic History` as the source of your data and select one or more JSON files to upload. They usually named as `2013_APRIL.json`, `2013_MAY.json`, etc.
+### Step 3: Upload the file to Dawarich
 
-Hit "Create Import" and your data will be imported in the background.
+1. Copy the file to your computer if you can, for example with AirDrop, Google Drive or a USB cable. You can also upload straight from the phone's browser.
+2. Sign in to Dawarich and open **My data → Imports**.
+3. Click **New import**.
+4. Choose your file. You can select several files, or a `.zip`, in one go.
+5. Click **Create Import** and keep the page open until the upload finishes.
 
-#### Phone Takeout (`location-history.json`)
+### Step 4: Check the result
 
-This file contains your location history in a JSON format. This is usually around a 100-200MB file with all your location history data.
+1. On the **Imports** page, wait until the status of your import changes to **Completed**. A large Timeline can take from a few minutes to an hour.
+2. Open the **Map** and pick a date from your history in the date selector at the top. The map opens on today, so your old trips won't show until you move to their dates.
 
-Select `Google Phone Takeout` as the source of your data and select the `location-history.json` file to upload.
+### If something goes wrong
 
-Hit "Create Import" and your data will be imported in the background.
+- **"Your Google Timeline data is encrypted"**: the file came from Google Takeout, and Google encrypts Timeline there. Export from the phone instead ([Step 2](#step-2-export-your-timeline-from-your-phone)).
+- **"This file contains your Google Maps settings"** or **"Timeline Edits format is not yet supported"**: you picked `Settings.json` or `Timeline Edits.json`. Upload `Records.json` or the monthly files instead.
+- **A `.gz` file is rejected**: Dawarich does not unpack `.gz`. Unpack it on your computer, or repack it as `.zip`.
+- **The import status is Failed**: hover the warning icon next to the status, or open the import, to see the reason. If it doesn't help, ask in our [Discord](https://discord.gg/pHsBjpt5J8) or on [GitHub](https://github.com/Freika/dawarich/discussions).
+- **The import is completed, but the map is empty**: check the date selector. The map shows today by default.
+
+## Other sources
 
 ### OwnTracks and Dawarich
 

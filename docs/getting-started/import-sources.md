@@ -14,8 +14,8 @@ You don't need to tell Dawarich what kind of file you're uploading. Go to **Impo
 
 | Source | File to upload | Guide |
 | --- | --- | --- |
-| Google Maps Timeline (phone) | `Timeline.json` / `location-history.json` | [Google Maps app export](/docs/getting-started/import-existing-data#google-maps-app-export) |
-| Google Takeout (old Location History) | `Records.json`, Semantic Location History `.json` | [Google Takeout](/docs/getting-started/import-existing-data#google-takeout-legacyoutdated) |
+| Google Maps Timeline (phone) | `Timeline.json` / `location-history.json` | [Export from your phone](/docs/getting-started/import-existing-data#step-2-export-your-timeline-from-your-phone) |
+| Google Takeout (old Location History) | `Records.json`, Semantic Location History `.json` | [Google Takeout](/docs/getting-started/import-existing-data#step-2-alternative-use-an-old-google-takeout-archive) |
 | Google Photos | Takeout `.zip` | [Google Photos](#google-photos) |
 | Strava | `.gpx`, `.fit`, `.tcx` | [Strava](#strava) |
 | Garmin Connect | `.fit`, `.gpx`, `.tcx` | [Garmin Connect](#garmin-connect) |
