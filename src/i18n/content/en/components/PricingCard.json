@@ -2,6 +2,8 @@
   "ribbon": " MOST POPULAR",
   "comingSoon": "COMING SOON",
   "billedMonthly": "billed monthly",
+  "billedYearly": "{price} billed yearly",
+  "periodMonth": "/month",
   "heading": "Join the Family waitlist",
   "subtext": "Be first to know the moment it launches — annual only, every Pro feature.",
   "buttonLabel": "Join the waitlist",

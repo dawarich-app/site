@@ -18,6 +18,24 @@ describe('PricingCard locale content', () => {
   });
 });
 
+describe('PricingCard annual price', () => {
+  const text = (selector) => document.querySelector(selector).textContent.replace(/[  ]/g, ' ');
+
+  it('leads with the monthly equivalent and shows the yearly total small', () => {
+    render(<Subject plan={PLANS.pro} />);
+
+    expect(text('.priceMainRow')).toBe('€10.00/month');
+    expect(text('.perMonth')).toBe('€119.99 billed yearly');
+  });
+
+  it('does the same for the annual-only Lite plan', () => {
+    render(<Subject plan={PLANS.lite} />);
+
+    expect(text('.priceMainRow')).toBe('€5.00/month');
+    expect(text('.perMonth')).toBe('€59.99 billed yearly');
+  });
+});
+
 describe('PricingCard billing toggle', () => {
   it('lets the Family card switch to monthly billing', async () => {
     const { fireEvent } = await import('@testing-library/react');

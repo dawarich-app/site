@@ -1,5 +1,6 @@
 import content from '@locale-content/components/PricingCard.json';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import { interpolate } from '@docusaurus/Interpolate';
 import { euroParts, formatEuro } from '@site/src/i18n/formatEuro';
 import { SmartLink } from '@site/src/i18n/RichText';
 import React, { useState } from "react";
@@ -11,11 +12,11 @@ export default function PricingCard({ plan, popular = false, deemph = false }) {
 	const [billing, setBilling] = useState("annual");
 	const hasMonthly = Boolean(plan.priceMonthly);
 	const monthly = hasMonthly && billing === "monthly";
-	const bigPrice = monthly ? plan.priceMonthly : plan.price;
-	const bigPeriod = monthly ? plan.periodMonthly : plan.period;
+	// Annual billing still leads with the price per month; the yearly total sits underneath.
+	const bigPrice = monthly ? Number(plan.priceMonthly) : Math.round((Number(plan.price) / 12) * 100) / 100;
 	const { i18n } = useDocusaurusContext();
 	const euro = (amount) => formatEuro(Number(amount), { locale: i18n.currentLocale });
-	const priceParts = euroParts(Number(bigPrice), { locale: i18n.currentLocale });
+	const priceParts = euroParts(bigPrice, { locale: i18n.currentLocale, decimals: 2 });
 
 	const cardClass = [
 		styles.card,
@@ -47,9 +48,6 @@ export default function PricingCard({ plan, popular = false, deemph = false }) {
 			{plan.price && (
 				<div className={styles.priceBlock}>
 					<div className={styles.priceTopRow}>
-						{plan.oldPrice && !monthly && (
-							<span className={styles.oldPrice}>{euro(plan.oldPrice)}</span>
-						)}
 						{hasMonthly && plan.save && !monthly && (
 							<span className={styles.saveBadge}>
 								<DwIcon name="trending-up" size={12} stroke={2.4} /> {plan.save}
@@ -60,10 +58,10 @@ export default function PricingCard({ plan, popular = false, deemph = false }) {
 						{priceParts.before && <span className={styles.currency}>{priceParts.before}</span>}
 						<span className={styles.bigPrice}>{priceParts.amount}</span>
 						{priceParts.after && <span className={styles.currency}>{priceParts.after}</span>}
-						<span className={styles.period}>{bigPeriod}</span>
+						<span className={styles.period}>{content.periodMonth}</span>
 					</div>
 					<div className={styles.perMonth}>
-						{monthly ? content.billedMonthly : plan.perMonth}
+						{monthly ? content.billedMonthly : interpolate(content.billedYearly, { price: euro(plan.price) })}
 					</div>
 				</div>
 			)}

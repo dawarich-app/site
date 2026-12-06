@@ -203,13 +203,6 @@
 	margin-bottom: 6px;
 	min-height: 22px;
 }
-.oldPrice {
-	font-size: 0.875rem;
-	font-weight: 600;
-	color: var(--strike);
-	text-decoration: line-through;
-	font-variant-numeric: tabular-nums;
-}
 .saveBadge {
 	display: inline-flex;
 	align-items: center;

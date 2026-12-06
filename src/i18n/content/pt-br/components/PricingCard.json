@@ -2,6 +2,8 @@
   "ribbon": " MAIS POPULAR",
   "comingSoon": "EM BREVE",
   "billedMonthly": "cobrado mensalmente",
+  "billedYearly": "{price} cobrado anualmente",
+  "periodMonth": "/mês",
   "heading": "Entre na lista de espera do Família",
   "subtext": "Saiba assim que ele for lançado — apenas anual, com todos os recursos Pro.",
   "buttonLabel": "Entrar na lista de espera",

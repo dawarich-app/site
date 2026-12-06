@@ -20,14 +20,16 @@ describe('PricingCard prices', () => {
   it('should keep the English price layout', () => {
     state.locale = 'en';
     render(<Subject plan={PLANS.family} />);
-    expect(text('.priceMainRow')).toMatch(/^€239\.99/);
+    expect(text('.priceMainRow')).toBe('€20.00/month');
+    expect(text('.perMonth')).toBe('€239.99 billed yearly');
     expect(text('.valueTotal')).toBe('€1,039');
   });
 
   it('should write prices the German way in German', () => {
     state.locale = 'de';
     render(<Subject plan={PLANS.family} />);
-    expect(text('.priceMainRow')).toMatch(/^239,99€/);
+    expect(text('.priceMainRow')).toBe('20,00€/month');
+    expect(text('.perMonth')).toBe('239,99 € billed yearly');
     expect(text('.valueTotal')).toBe('1.039 €');
     expect(text('.valueAmount')).toBe('180 €');
   });
