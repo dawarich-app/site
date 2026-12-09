@@ -23,6 +23,7 @@ Currently, Dawarich supports the following options for reverse geocoding service
 - [Photon](https://photon.komoot.io/) (free, limited usage, [1 request per second](https://photon.komoot.io/))
 - [Self-hosted Photon](#setting-up-your-own-reverse-geocoding-service) (free, unlimited usage)
 - [Nominatim](https://nominatim.org/) (free, limited usage, see [Nominatim usage policy](https://operations.osmfoundation.org/policies/nominatim/)) or [self-hosted](https://github.com/mediagis/nominatim-docker) Nominatim instance (free, unlimited usage)
+- [GridPin](https://gridpin.dev/dawarich-reverse-geocoding) (free, self-hosted, Nominatim-compatible: set `NOMINATIM_API_HOST`; covers only the countries it has a data file for, and points elsewhere get no address)
 
 Please make sure you have read and understood the pricing and usage limits of each service before choosing one.
 
