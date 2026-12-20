@@ -60,6 +60,11 @@ Walking, running, cycling, driving, bus and motorcycle sections are eligible. Un
 
 ## Test with a small group
 
-Before enabling map matching, enable the `map_matching_shadow_mode` Flipper flag. Add only users who agreed to share their traces to `map_matching_sample` as individual actors. With an empty sample, shadow mode sends no tracks. Workers check membership again when a job starts. To let a tester see results, grant `map_matching_preview` separately. Preview access alone never enrolls anyone in the sample.
+As an administrator, open `/admin/flipper` before enabling map matching.
+
+1. Enable `map_matching_shadow_mode` for everyone. With an empty sample, shadow mode sends no tracks.
+2. In `map_matching_sample`, add each consenting tester as an individual actor. For user ID 42, enter `User;42`. Workers check membership again when a job starts.
+3. To show a tester their results, add the same actor to `map_matching_preview`. Preview access alone never enrolls anyone in the sample.
+4. Enable map matching in Instance settings.
 
 Turning off shadow mode while map matching is enabled opens processing to all users. Disable matching first to end a trial without expanding it.
