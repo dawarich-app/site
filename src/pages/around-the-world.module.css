@@ -1,0 +1,145 @@
+.page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 4rem) 1.25rem 4rem;
+}
+.header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 2.5rem;
+}
+.eyebrow {
+  color: var(--dw-text-secondary);
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+  margin-bottom: .85rem;
+}
+.header h1 {
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+  letter-spacing: -.05em;
+  line-height: 1.05;
+  margin-bottom: 1rem;
+}
+.header h1 span { color: var(--dw-primary); }
+.header p {
+  color: var(--dw-text-secondary);
+  font-size: 1.15rem;
+  line-height: 1.65;
+  margin: 0;
+}
+.globe {
+  position: relative;
+  min-height: 580px;
+  border: 1px solid var(--dw-border);
+  border-radius: 1.25rem;
+  overflow: hidden;
+  background: #e7edf2;
+  box-shadow: var(--shadow-sm);
+}
+.map { position: absolute; inset: 0; }
+.mapLabel {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  background: rgba(255,255,255,.92);
+  color: #242424;
+  padding: .5rem .85rem;
+  border-radius: 2rem;
+  font-size: .8rem;
+  font-weight: 600;
+  pointer-events: none;
+  box-shadow: var(--shadow-sm);
+}
+.pin {
+  width: 76px;
+  height: 76px;
+  border: 3px solid white;
+  border-radius: 14px;
+  background: #2563eb;
+  box-shadow: 0 4px 16px #0005;
+  cursor: pointer;
+  padding: 0;
+}
+.pin::after {
+  content: '';
+  position: absolute;
+  bottom: -7px;
+  left: calc(50% - 6px);
+  width: 12px;
+  height: 12px;
+  transform: rotate(45deg);
+  background: white;
+  z-index: -1;
+}
+.pin img { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; display: block; }
+.pin:hover img { filter: brightness(1.08); }
+.pin:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+.fallback { position: absolute; inset: 40% 1rem auto; text-align: center; color: #242424; }
+.exploreHint { text-align: center; color: var(--dw-text-secondary); margin-top: 1rem; font-size: .9rem; }
+.locationLink { border: 0; background: transparent; padding: 0 .4rem; color: var(--dw-primary); font: inherit; font-weight: 600; cursor: pointer; }
+.lightbox {
+  padding: 0;
+  border: 1px solid var(--dw-border);
+  border-radius: 1rem;
+  background: var(--dw-bg-elevated);
+  color: var(--dw-text);
+  max-width: min(940px, calc(100vw - 2rem));
+  width: max-content;
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  box-shadow: var(--shadow-2xl);
+}
+.lightbox::backdrop { background: rgba(15, 23, 42, .85); backdrop-filter: blur(5px); }
+.lightboxBody { position: relative; }
+.imageStage { position: relative; background: #101418; }
+.lightboxPhoto { display: block; width: min(640px, calc(100vw - 2rem)); height: min(62dvh, 640px); object-fit: contain; }
+.close, .previous, .next {
+  position: absolute;
+  z-index: 1;
+  background: #111827b8;
+  color: #fff;
+  border: 1px solid #ffffff50;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-content: center;
+  font: inherit;
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.close { right: .75rem; top: .75rem; z-index: 2; }
+.previous, .next { top: 50%; transform: translateY(-50%); }
+.previous { left: .75rem; }
+.next { right: .75rem; }
+.close:hover, .previous:hover, .next:hover { background: #111827; }
+.caption { padding: .8rem 1.3rem 1rem; }
+.caption h2 { font-size: 1.5rem; margin-bottom: .35rem; }
+.caption p { margin-bottom: .5rem; color: var(--dw-text-secondary); }
+.location { font-size: .8rem; font-weight: 600; }
+.thumbnails { display: flex; align-items: center; gap: .5rem; }
+.thumbnails button {
+  background: transparent;
+  padding: 2px;
+  border: 2px solid transparent;
+  border-radius: .55rem;
+  cursor: pointer;
+}
+.thumbnails button[aria-pressed="true"] { border-color: var(--dw-primary); }
+.thumbnails img { display: block; width: 44px; height: 44px; object-fit: cover; border-radius: .25rem; }
+.thumbnails span { font-size: .8rem; color: var(--dw-text-secondary); }
+.invitation {
+  margin: 2rem auto 0;
+  max-width: 720px;
+  text-align: center;
+  padding: 2rem 1rem 0;
+}
+.invitation p { color: var(--dw-text-secondary); }
+@media (max-width: 760px) {
+  .globe { min-height: 390px; }
+  .pin { width: 64px; height: 64px; }
+  .lightboxPhoto { height: min(54dvh, 500px); }
+  .header { margin-bottom: 1.5rem; }
+}
