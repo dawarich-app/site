@@ -97,7 +97,7 @@ Prefer to install it yourself? Follow the steps below.
 docker compose up -d
 ```
 
-4. You're all set! Visit your Dawarich instance at `http://localhost:3000` or `http://<your-server-ip>:3000`. The default credentials are `demo@dawarich.app` and `safepassword`
+4. You're all set! Visit your Dawarich instance at `http://localhost:3000` or `http://<your-server-ip>:3000`. Starting with version 1.26.0, there are no default credentials: the first time you open a new instance, it asks you to create the administrator account. Versions before 1.26.0 start with the account `demo@dawarich.app` and the password `safepassword`. Its password is public, so change both in Settings right after you sign in.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/j6xNtSNzrwQ?si=9VFoYMdFl2jSTGWr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
