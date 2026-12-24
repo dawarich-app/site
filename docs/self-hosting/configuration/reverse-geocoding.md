@@ -6,7 +6,9 @@ description: Configure reverse geocoding in Dawarich using Photon, Geoapify, Nom
 
 # Reverse geocoding
 
-Reverse geocoding is the process of converting geographic coordinates into a human-readable address. By default, reverse geocoding is disabled in Dawarich.
+Reverse geocoding is the process of converting geographic coordinates into a human-readable address. Reverse geocoding is disabled until a geocoding service is available.
+
+On versions with **Instance settings → Map matching**, Dawarich can [reuse Atlas or ChibiGeo](./map-matching.md#share-a-connection) for geocoding even when matching is off. An explicit geocoder takes priority. To prevent automatic lookups when no geocoder is configured, turn off sharing under **Photon** or set `GEOCODING_USE_MAP_MATCHING=false`.
 
 :::tip Recommended: chibigeo
 
@@ -43,7 +45,7 @@ Please be aware that any external reverse geocoding service should be used at yo
 
 ## How to enable reverse geocoding
 
-To enable reverse geocoding, you need to provide correct ENV variables for the reverse geocoding service you want to use. Here is an example of how to do it:
+Configure the service in **Instance settings** or pass its environment variables to the application and worker as shown below.
 
 
 <details>
