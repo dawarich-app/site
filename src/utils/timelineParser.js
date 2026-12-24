@@ -627,6 +627,21 @@ export function parseSemanticSegments(data) {
     }
   }
 
+  // Phone exports can carry raw positions only, with no visits or paths.
+  for (const signal of Array.isArray(data.rawSignals) ? data.rawSignals : []) {
+    const position = signal?.position;
+    const coords = parseGeoString(position?.LatLng);
+    if (!coords || !position.timestamp) continue;
+    points.push({
+      id: `signal-${fileId}-${points.length}`,
+      lat: coords.lat,
+      lng: coords.lng,
+      timestamp: position.timestamp,
+      accuracy: position.accuracyMeters ?? null,
+      type: 'location_record',
+    });
+  }
+
   console.log(`[parseSemanticSegments] Parsed ${points.length} points and ${paths.length} paths`);
 
   // Sort points by timestamp (optimized for large datasets)

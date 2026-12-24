@@ -156,16 +156,40 @@ describe('buildDayIndex', () => {
     expect(buildDayIndex([], []).size).toBe(0);
   });
 
-  it('drops non-visit, non-journey points (location_record, activity_start, etc.)', () => {
+  it('drops points that are neither visits, journeys nor raw location records', () => {
     const records = [
-      { id: 'r1', lat: 52.52, lng: 13.40, type: 'location_record', timestamp: '2024-04-14T08:30:00Z' },
       { id: 'a1', lat: 52.52, lng: 13.40, type: 'activity_start', timestamp: '2024-04-14T08:30:00Z' },
+      { id: 'g1', lat: 52.52, lng: 13.40, type: 'place_aggregate' },
     ];
     expect(buildDayIndex(records, []).size).toBe(0);
   });
 });
 
 import { buildYearStats, buildMonthGrid } from './timelineDays';
+
+describe('buildDayIndex with raw location records only', () => {
+  // Records.json and phone exports with only rawSignals carry raw points, no visits or paths.
+  const record = (timestamp, lat = 52.52, lng = 13.4) => ({ type: 'location_record', lat, lng, timestamp });
+
+  it('creates a day for every date that has raw points, with no entries', () => {
+    const idx = buildDayIndex([
+      record('2013-01-04T10:00:00Z'),
+      record('2013-01-04T12:30:00Z', 52.53, 13.42),
+      record('2013-01-05T09:00:00Z'),
+    ], []);
+
+    expect([...idx.keys()]).toEqual(['2013-01-04', '2013-01-05']);
+    const day = idx.get('2013-01-04');
+    expect(day.entries).toEqual([]);
+    expect(day.summary.trackedSeconds).toBe(9000);
+    expect(day.bounds).toEqual({ swLat: 52.52, swLng: 13.4, neLat: 52.53, neLng: 13.42 });
+  });
+
+  it('skips raw points without a usable timestamp', () => {
+    const idx = buildDayIndex([record(null), record('not a date')], []);
+    expect(idx.size).toBe(0);
+  });
+});
 
 describe('buildYearStats', () => {
   it('aggregates day index by year and tracks busiest day', () => {
