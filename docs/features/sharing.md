@@ -76,7 +76,9 @@ Trip and track links show the trip or track with the sections you enabled when c
 
 ## Monthly stats and yearly digest
 
-Monthly statistics and the year-end digest are shared from their own pages, with an older and simpler mechanism:
+For annual Wrapped links, printable PDFs and visibility controls, see [Travel passport](/docs/features/travel-passport#sharing-and-printing). The Lifetime passport stays private.
+
+You can also share monthly statistics and year-end digests from their own pages.
 
 - The address contains a unique ID, and the link expires after 1 hour, 12 hours, 24 hours, 1 week or 1 month.
 - There is no magic phrase and no view counter, and these links do not appear in the **Shared** tab.

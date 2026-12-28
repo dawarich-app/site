@@ -15,8 +15,7 @@ the app's Natural Earth boundaries simplified to 0.5 degrees.
 
 Edit the copy in `src/i18n/content/<locale>/pages/passport.json`. Check
 `npm run i18n:validate` and `npm test -- src/pages/passport`. The app's
-privacy rules and aggregation are documented in `docs/wrapped-passport.md`
-in the Dawarich repository.
+privacy rules and aggregation are documented in [the contributor notes](contributing/wrapped-passport.md).
 
 ### Press resources and footer
 

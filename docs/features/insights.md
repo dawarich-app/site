@@ -14,6 +14,8 @@ Navigate to the Insights page from the main navigation menu, or open `/insights`
 
 Use **Update stats** in the page header to recalculate the selected year, or every year when **All Time** is selected. Monthly statistics pages and public month sharing are described on the [Stats](/docs/features/stats) page.
 
+Select **Lifetime passport** to [explore your travel history and print a passport](/docs/features/travel-passport).
+
 ## Overview Stats
 
 At the top of the Insights page, you'll find key metrics for the selected period:
