@@ -1,0 +1,22 @@
+{
+  "title": "Reisepass",
+  "heading": "Wo warst du schon?",
+  "intro": "Mach aus deiner Google Timeline einen Reisepass. Entdecke jedes Jahr auf der Karte, sammle Länderstempel und erinnere dich an deine weitesten Reisen.",
+  "cta": "Reisepass erstellen",
+  "guide": "Google Timeline importieren",
+  "demo": "Beispielpass",
+  "open": "Reisepass öffnen",
+  "previous": "Vorherige Seite",
+  "next": "Nächste Seite",
+  "restart": "Zum Einband",
+  "countries": "Länder",
+  "cities": "Städte",
+  "years": "Erfasste Jahre",
+  "stamps": "Erste Besuche",
+  "tickets": "Fahrkarten",
+  "train": "Bahn",
+  "bus": "Busfahrt",
+  "plane": "Flug",
+  "time": "der erfassten Zeit",
+  "privacy": "Dein Reisepass über alle Jahre bleibt privat. Du entscheidest, was du aus den einzelnen Jahren teilst."
+}

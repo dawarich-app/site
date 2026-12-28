@@ -1,0 +1,22 @@
+{
+  "title": "旅行护照",
+  "heading": "你去过哪些地方？",
+  "intro": "将 Google Timeline 变成一本旅行护照。逐年查看旅行地图，收集各国印章，重温走得最远的旅程。",
+  "cta": "创建我的护照",
+  "guide": "如何导入 Google Timeline",
+  "demo": "护照示例",
+  "open": "打开护照",
+  "previous": "上一页",
+  "next": "下一页",
+  "restart": "返回封面",
+  "countries": "国家",
+  "cities": "城市",
+  "years": "记录年数",
+  "stamps": "首次到访",
+  "tickets": "旅行票据",
+  "train": "火车",
+  "bus": "公交车",
+  "plane": "飞机",
+  "time": "占记录时间的比例",
+  "privacy": "终身护照仅自己可见。每年护照中要分享哪些内容，由你决定。"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Travel Passport",
+  "heading": "Where have you been?",
+  "intro": "Turn your Google Timeline into a passport. See every year on a map, collect country stamps and rediscover the trips that took you furthest.",
+  "cta": "Create my passport",
+  "guide": "How to import Google Timeline",
+  "demo": "Sample passport",
+  "open": "Open passport",
+  "previous": "Previous page",
+  "next": "Next page",
+  "restart": "Back to cover",
+  "countries": "Countries",
+  "cities": "Cities",
+  "years": "Years tracked",
+  "stamps": "First visits",
+  "tickets": "Travel tickets",
+  "train": "Train",
+  "bus": "Bus",
+  "plane": "Flying",
+  "time": "of tracked time",
+  "privacy": "Your lifetime passport is private. Choose what to share from each annual edition."
+}

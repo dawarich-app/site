@@ -79,6 +79,10 @@
     "message": "Compteur de jours de résidence fiscale",
     "description": "Navbar item with label Tax Residency Day Counter"
   },
+  "item.label.Travel Passport": {
+    "message": "Passeport de voyage",
+    "description": "Navbar item with label Travel Passport"
+  },
   "item.label.Map Poster Studio": {
     "message": "Atelier d’affiches cartographiques",
     "description": "Navbar item with label Map Poster Studio"

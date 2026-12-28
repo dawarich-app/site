@@ -79,6 +79,10 @@
     "message": "税务居民停留天数统计",
     "description": "Navbar item with label Tax Residency Day Counter"
   },
+  "item.label.Travel Passport": {
+    "message": "旅行护照",
+    "description": "Navbar item with label Travel Passport"
+  },
   "item.label.Map Poster Studio": {
     "message": "地图海报工作室",
     "description": "Navbar item with label Map Poster Studio"

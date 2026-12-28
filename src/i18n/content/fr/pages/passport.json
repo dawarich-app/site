@@ -1,0 +1,22 @@
+{
+  "title": "Passeport de voyage",
+  "heading": "Où êtes-vous allé ?",
+  "intro": "Transformez votre Google Timeline en passeport. Explorez la carte année par année, collectionnez les tampons et retrouvez vos plus grands voyages.",
+  "cta": "Créer mon passeport",
+  "guide": "Comment importer Google Timeline",
+  "demo": "Exemple de passeport",
+  "open": "Ouvrir le passeport",
+  "previous": "Page précédente",
+  "next": "Page suivante",
+  "restart": "Retour à la couverture",
+  "countries": "Pays",
+  "cities": "Villes",
+  "years": "Années suivies",
+  "stamps": "Premières visites",
+  "tickets": "Titres de transport",
+  "train": "En train",
+  "bus": "En bus",
+  "plane": "En avion",
+  "time": "du temps enregistré",
+  "privacy": "Votre passeport de vie est privé. Choisissez ce que vous partagez pour chaque année."
+}

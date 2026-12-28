@@ -39,6 +39,10 @@
     "message": "Location Tracking",
     "description": "Navbar item with label Location Tracking"
   },
+  "item.label.Travel Passport": {
+    "message": "Travel Passport",
+    "description": "Navbar item with label Travel Passport"
+  },
   "item.label.Map Poster Studio": {
     "message": "Map Poster Studio",
     "description": "Navbar item with label Map Poster Studio"

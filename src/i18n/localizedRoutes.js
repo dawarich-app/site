@@ -44,6 +44,7 @@ export const LOCALIZED_ROUTES = [
   '/location-sharing/',
   '/family/',
   '/tax-residency/',
+  '/passport/',
   '/poster-studio/',
   '/cloud/',
   '/about/',
