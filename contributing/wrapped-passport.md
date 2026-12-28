@@ -16,8 +16,9 @@ preview uses the current versioned action URLs from the Turbo response.
 
 - `Users::Digests::Wrapped::Scenes` derives captions from yearly aggregates.
   The owner sees all available facts. The shared book and PNGs use only
-  public scenes. The summary reuses an allowed caption. A hidden distance
-  also removes the peak month's share of the annual total.
+  public scenes. The summary reuses an allowed caption. The peak month's
+  distance and percentage require both distance and monthly visibility.
+  Pre-Wrapped links also omit the month name until monthly sharing is enabled.
 - `app/services/users/digests/wrapped/card_story.svg.erb` draws the summary
   and common frame. The six other topics use the templates in the adjacent
   `art/` directory. The city skyline and ticket diagram are decorative.
@@ -35,10 +36,11 @@ preview uses the current versioned action URLs from the Turbo response.
 
 Owners can open `/users/digests/lifetime/wrapped` from Insights, the digest
 list or any annual passport. The selector lists ready, eligible editions
-within the plan window. Lifetime is built on demand from scoped monthly
-statistics, including the current year. A ready digest can supply missing
-country names and code-only visits. Its distance is used only for years
-with no monthly records. Annual snapshots that overlap the plan cutoff
+within the plan window. The selector also links a partial first year when
+`YearPolicy` allows it. Lifetime is built on demand from scoped monthly
+statistics, including the current year. A ready digest supplies code-only visits
+when monthly statistics exist. Its named places and distance are used only
+for years with no monthly records. Annual snapshots that overlap the plan cutoff
 are excluded. No new digest, share token or public card is persisted.
 
 The slider changes the map through the selected year. Figures cover the
@@ -47,7 +49,7 @@ country. Cities are distinct within each canonical country. Coverage is
 the fraction of the achievement country catalog visited, independent of
 land area. The first year wins a tie for the greatest distance.
 
-Annual transport tickets reuse the digest's top four positive mode shares,
+Annual transport tickets and the transport image reuse the digest's top four positive mode shares,
 excluding stationary and unknown. Each percentage still uses the total
 tracked time. The existing transport switch controls both tickets and the
 transport image. Public Cloud links lead to the synthetic demo at
@@ -65,7 +67,11 @@ including visibility-filtered awards and records, and streams SVG pages into
 a temporary directory for one bounded `rsvg-convert` invocation.
 
 `Users::Digests::Wrapped::History` supplies annual and Lifetime records.
-Annual results stop at the edition year. The separate records switch defaults
+Annual results stop at the edition year and take that year's totals and places
+from the saved edition. Day and season records require matching monthly
+distances. A seasonal city must also appear in the edition. Lifetime selects
+the earliest year for equal return intervals and four-season observations.
+The separate records switch defaults
 to off. Location details also require the map and, for cities, city names.
 Visits in two different years describe observations in the available data.
 The [user guide](/docs/features/travel-passport) covers display rules.
