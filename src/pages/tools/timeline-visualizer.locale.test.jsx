@@ -15,5 +15,11 @@ describe('timeline-visualizer locale content', () => {
     render(<Subject  />);
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(content.h1);
     expect(document.querySelector('link[rel="canonical"]')).toBeNull();
+    expect(screen.getByRole('link', { name: 'Make a travel recap video' })).toHaveAttribute('href', '/tools/route-video-maker/');
+    expect(screen.getByText(content.travelRecap.body)).toBeInTheDocument();
+    expect(screen.getByText(content.exportData.methods[0].steps[0])).toBeInTheDocument();
+    expect(screen.getByText(content.exportData.methods[1].steps[0])).toBeInTheDocument();
+    expect(screen.getByText(content.exportData.methods[2].steps[0])).toBeInTheDocument();
+
   });
 });

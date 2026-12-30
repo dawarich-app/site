@@ -26,7 +26,7 @@
     "steps": [
       {
         "name": "Google-Timeline-Daten exportieren",
-        "text": "Besuche takeout.google.com, wähle Standortverlauf (Timeline) und exportiere die Daten. Alternativ unter Android: Google Maps → Einstellungen → Standort → Timeline → Exportieren. Unter iOS: Google Maps → Einstellungen → Persönliche Inhalte → Timeline-Daten exportieren."
+        "text": "Unter Android: Öffne die Einstellungen deines Smartphones (nicht Google Maps) → Standort → Standortdienste → Timeline → Timeline-Daten exportieren → Weiter → Ordner auswählen → Speichern. Unter iOS: Öffne Google Maps → tippe auf dein Profilbild → Einstellungen → Standort und Datenschutz → Timeline-Daten exportieren → In Dateien sichern. Falls du bereits ein Archiv hast, entpacke die Standort-JSON-Dateien (Records.json oder monatliche Semantic-Location-History-Dateien) und wähle sie hier aus."
       },
       {
         "name": "JSON-Dateien hochladen",
@@ -41,24 +41,27 @@
   },
   "exportData": {
     "title": "Du hast deine Daten noch nicht? So exportierst du sie",
-    "intro": "Du kannst deine Google-Timeline-Daten mit einer der folgenden Methoden exportieren. Falls eine nicht funktioniert, versuche eine andere.",
-    "warning": "Leider können manche Nutzer ihre Standortdaten möglicherweise nicht exportieren, weil Google die Speicherung von Standortdaten auf neue Richtlinien umgestellt hat.",
+    "intro": "Exportiere die Daten von dem Smartphone, auf dem deine Timeline gespeichert ist. Du kannst auch ein älteres Google-Takeout-Archiv verwenden, falls du bereits eines hast.",
+    "warning": "Ein neuer Google-Takeout-Export enthält häufig keine Timeline-Daten mehr. Fehlt der Verlauf auf dem Smartphone, suche nach einem Backup oder älteren Export.",
     "converterHint": "Du hast deinen Export schon? Mit dem kostenlosen [Google-Timeline-Konverter](/tools/google-timeline-converter/) kannst du ihn auch in GPX, KML oder GeoJSON umwandeln.",
     "methods": [
       {
-        "title": "Google Takeout:",
+        "title": "Unter Android:",
         "steps": [
-          "Besuche [takeout.google.com](https://takeout.google.com/) → Wähle Standortverlauf (Timeline) → Exportieren",
-          "Diese Methode funktioniert möglicherweise nicht für alle, da Google die Speicherung und den Export von Standortdaten geändert hat. Mehr dazu in unserem [Blog](https://dawarich.app/blog/migrating-from-google-location-history-to-dawarich)."
+          "Öffne die Einstellungen deines Smartphones (nicht Google Maps) → Standort → Standortdienste → Timeline → Timeline-Daten exportieren → Weiter → Ordner auswählen → Speichern."
         ]
       },
       {
-        "title": "Unter Android:",
-        "steps": ["Google Maps öffnen → Einstellungen → Standort → Standortdienste → Timeline → Timeline exportieren"]
+        "title": "Unter iOS:",
+        "steps": [
+          "Öffne Google Maps → tippe auf dein Profilbild → Einstellungen → Standort und Datenschutz → Timeline-Daten exportieren → In Dateien sichern."
+        ]
       },
       {
-        "title": "Unter iOS:",
-        "steps": ["Google Maps öffnen → Einstellungen → Persönliche Inhalte → Timeline-Daten exportieren"]
+        "title": "Vorhandenes Google-Takeout-Archiv:",
+        "steps": [
+          "Falls du bereits ein Archiv hast, entpacke die Standort-JSON-Dateien (Records.json oder monatliche Semantic-Location-History-Dateien) und wähle sie hier aus."
+        ]
       }
     ]
   },
@@ -90,11 +93,11 @@
     },
     {
       "q": "Wie kann ich meine Google Timeline wieder im Web ansehen?",
-      "a": "Exportiere deine Timeline-Daten vom Smartphone (Google Maps → Einstellungen → Standort → Timeline → Timeline-Daten exportieren) oder über Google Takeout und lade dann die JSON-Dateien hier hoch. So erhältst du wieder eine Zeitleiste im Web mit Kalender, Karte und täglichen Details, ganz ohne Google-Konto. Für eine dauerhafte, stets aktuelle Zeitleiste kannst du dieselben Dateien in Dawarich importieren."
+      "a": "Exportiere deine Timeline vom Smartphone wie oben beschrieben oder wähle die JSON-Dateien aus einem älteren Google-Takeout-Archiv aus. So erhältst du wieder eine Zeitleiste im Web mit Kalender, Karte und täglichen Details, ganz ohne Google-Konto. Für eine dauerhafte, stets aktuelle Zeitleiste kannst du dieselben Dateien in Dawarich importieren."
     },
     {
       "q": "Wie exportiere ich meine Google-Timeline-Daten?",
-      "a": "Es gibt drei Methoden: (1) Google Takeout unter takeout.google.com: Standortverlauf auswählen und exportieren. Das funktioniert allerdings nicht mehr für alle. (2) Unter Android: Google Maps → Einstellungen → Standort → Standortdienste → Timeline → Timeline exportieren. (3) Unter iOS: Google Maps → Einstellungen → Persönliche Inhalte → Timeline-Daten exportieren. Wir empfehlen, alle Methoden auszuprobieren und möglichst bald zu exportieren."
+      "a": "Unter Android: Öffne die Einstellungen deines Smartphones (nicht Google Maps) → Standort → Standortdienste → Timeline → Timeline-Daten exportieren → Weiter → Ordner auswählen → Speichern. Unter iOS: Öffne Google Maps → tippe auf dein Profilbild → Einstellungen → Standort und Datenschutz → Timeline-Daten exportieren → In Dateien sichern. Falls du bereits ein Archiv hast, entpacke die Standort-JSON-Dateien (Records.json oder monatliche Semantic-Location-History-Dateien) und wähle sie hier aus."
     },
     {
       "q": "Kann ich jahrelange Standortdaten auf einmal visualisieren?",
@@ -125,23 +128,43 @@
       "title": "Was kannst du in deinen Daten entdecken?",
       "paragraphs": [],
       "items": [
-        { "body": "**Reisemuster** — Sieh jede deiner Reisen, vom täglichen Arbeitsweg bis zur internationalen Reise" },
-        { "body": "**Aufenthalte an Orten** — Entdecke deine meistbesuchten Standorte mit Ankunfts- und Abfahrtszeiten" },
-        { "body": "**Aktivitätstypen** — Sieh Abschnitte zu Gehen, Autofahren, Radfahren und öffentlichen Verkehrsmitteln aus Semantic Location History" },
-        { "body": "**Veränderungen von Jahr zu Jahr** — Filtere nach Jahr, um die Entwicklung deiner Bewegungsmuster zu sehen" },
-        { "body": "**Vergessene Erinnerungen** — Entdecke das Restaurant, den Park oder das Viertel wieder, das du vor Jahren besucht hast" }
+        {
+          "body": "**Reisemuster** — Sieh jede deiner Reisen, vom täglichen Arbeitsweg bis zur internationalen Reise"
+        },
+        {
+          "body": "**Aufenthalte an Orten** — Entdecke deine meistbesuchten Standorte mit Ankunfts- und Abfahrtszeiten"
+        },
+        {
+          "body": "**Aktivitätstypen** — Sieh Abschnitte zu Gehen, Autofahren, Radfahren und öffentlichen Verkehrsmitteln aus Semantic Location History"
+        },
+        {
+          "body": "**Veränderungen von Jahr zu Jahr** — Filtere nach Jahr, um die Entwicklung deiner Bewegungsmuster zu sehen"
+        },
+        {
+          "body": "**Vergessene Erinnerungen** — Entdecke das Restaurant, den Park oder das Viertel wieder, das du vor Jahren besucht hast"
+        }
       ]
     },
     {
       "title": "Unterstützte Google-Exportformate",
       "paragraphs": [],
       "items": [
-        { "body": "**Records.json** — GPS-Rohdaten im E7-Koordinatenformat. Die größte Datei, die jede Standortmessung enthält" },
-        { "body": "**Semantic Location History** — Monatsdateien (z. B. 2022_APRIL.json) mit Aufenthalten an Orten, Adressen und Aktivitätsabschnitten" },
-        { "body": "**Timeline-Export vom Smartphone** — Neueres Format aus Google Maps unter Android/iOS mit semanticSegments und Timeline-Pfaden" },
-        { "body": "**Einstellungen & TimelineEdits** — Zusätzliche Metadatendateien aus Google-Takeout-Exporten" }
+        {
+          "body": "**Records.json** — GPS-Rohdaten im E7-Koordinatenformat. Die größte Datei, die jede Standortmessung enthält"
+        },
+        {
+          "body": "**Semantic Location History** — Monatsdateien (z. B. 2022_APRIL.json) mit Aufenthalten an Orten, Adressen und Aktivitätsabschnitten"
+        },
+        {
+          "body": "**Timeline-Export vom Smartphone** — Neueres Format aus Google Maps unter Android/iOS mit semanticSegments und Timeline-Pfaden"
+        },
+        {
+          "body": "**Einstellungen & TimelineEdits** — Zusätzliche Metadatendateien aus Google-Takeout-Exporten"
+        }
       ],
-      "footer": ["Die Visualisierung erkennt das Format automatisch. Du kannst mehrere Dateien gleichzeitig hochladen, um Daten verschiedener Exportmethoden zu kombinieren."]
+      "footer": [
+        "Die Visualisierung erkennt das Format automatisch. Du kannst mehrere Dateien gleichzeitig hochladen, um Daten verschiedener Exportmethoden zu kombinieren."
+      ]
     },
     {
       "title": "Was ist mit Google Maps Timeline passiert?",
@@ -152,24 +175,48 @@
     },
     {
       "title": "Vergleich mit anderen Visualisierungen",
-      "paragraphs": ["Es gibt mehrere Werkzeuge zum Anzeigen von Google-Standortdaten. So unterscheidet sich dieses:"],
-      "items": [
-        { "body": "**Vergleich mit LocationHistoryVisualizer.com** — Beschränkt sich auf Heatmaps. Dieses Werkzeug zeigt einzelne Punkte, Pfade, Aufenthalte an Orten und Aktivitätsabschnitte mit detaillierten Filtern" },
-        { "body": "**Vergleich mit Google Maps Timeline** — Googles Web-Timeline wurde abgeschaltet. Dies ist eine unabhängige, datenschutzfreundliche Alternative für deine exportierten Daten" },
-        { "body": "**Vergleich mit GitHub-Projekten** — Die meisten quelloffenen Ansichten unterstützen nur ältere Exportformate. Dieses Werkzeug verarbeitet alle Google-Formate einschließlich der neuesten Smartphone-Exporte" }
+      "paragraphs": [
+        "Es gibt mehrere Werkzeuge zum Anzeigen von Google-Standortdaten. So unterscheidet sich dieses:"
       ],
-      "footer": ["Brauchst du stattdessen eine Heatmap? Probiere unseren [GPS-Heatmap-Generator](/tools/heatmap-generator)."]
+      "items": [
+        {
+          "body": "**Vergleich mit LocationHistoryVisualizer.com** — Beschränkt sich auf Heatmaps. Dieses Werkzeug zeigt einzelne Punkte, Pfade, Aufenthalte an Orten und Aktivitätsabschnitte mit detaillierten Filtern"
+        },
+        {
+          "body": "**Vergleich mit Google Maps Timeline** — Googles Web-Timeline wurde abgeschaltet. Dies ist eine unabhängige, datenschutzfreundliche Alternative für deine exportierten Daten"
+        },
+        {
+          "body": "**Vergleich mit GitHub-Projekten** — Die meisten quelloffenen Ansichten unterstützen nur ältere Exportformate. Dieses Werkzeug verarbeitet alle Google-Formate einschließlich der neuesten Smartphone-Exporte"
+        }
+      ],
+      "footer": [
+        "Brauchst du stattdessen eine Heatmap? Probiere unseren [GPS-Heatmap-Generator](/tools/heatmap-generator)."
+      ]
     },
     {
       "title": "Weitere Werkzeuge",
       "paragraphs": [],
       "items": [
-        { "body": "[GPS-Heatmap-Generator](/tools/heatmap-generator) — Heatmaps aus GPX, FIT, TCX und anderen GPS-Dateien erstellen" },
-        { "body": "[GPX-Tracks zusammenführen](/tools/gpx-merger) — Mehrere GPX-Dateien zu einer kombinieren" },
-        { "body": "[Foto-Geodaten auslesen](/tools/photo-geotagging) — GPS-Koordinaten aus deinen Fotos extrahieren" },
-        { "body": "[GeoJSON-zu-GPX-Konverter](/tools/geojson-to-gpx) — Deine Standortdaten in das GPX-Format umwandeln" }
+        {
+          "body": "[GPS-Heatmap-Generator](/tools/heatmap-generator) — Heatmaps aus GPX, FIT, TCX und anderen GPS-Dateien erstellen"
+        },
+        {
+          "body": "[GPX-Tracks zusammenführen](/tools/gpx-merger) — Mehrere GPX-Dateien zu einer kombinieren"
+        },
+        {
+          "body": "[Foto-Geodaten auslesen](/tools/photo-geotagging) — GPS-Koordinaten aus deinen Fotos extrahieren"
+        },
+        {
+          "body": "[GeoJSON-zu-GPX-Konverter](/tools/geojson-to-gpx) — Deine Standortdaten in das GPX-Format umwandeln"
+        }
       ],
-      "footer": ["Mehr dazu: [So haben wir diese Visualisierung entwickelt](/blog/building-a-privacy-first-google-timeline-visualizer) | [Umstieg vom Google-Standortverlauf](/blog/migrating-from-google-location-history-to-dawarich)"]
+      "footer": [
+        "Mehr dazu: [So haben wir diese Visualisierung entwickelt](/blog/building-a-privacy-first-google-timeline-visualizer) | [Umstieg vom Google-Standortverlauf](/blog/migrating-from-google-location-history-to-dawarich)"
+      ]
     }
-  ]
+  ],
+  "travelRecap": {
+    "title": "Erstelle ein Reisevideo",
+    "body": "Nutze deine Timeline-Datei im kostenlosen Route Video Maker und lade ein vertikales MP4 herunter. Kein Konto nötig."
+  }
 }

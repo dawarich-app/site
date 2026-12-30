@@ -26,7 +26,7 @@
     "steps": [
       {
         "name": "Export your Google Timeline data",
-        "text": "Visit takeout.google.com, select Location History (Timeline), and export. Alternatively, on Android: Google Maps → Settings → Location → Timeline → Export. On iOS: Google Maps → Settings → Personal Content → Export Timeline data."
+        "text": "On Android: Open your phone's Settings app (not Google Maps) → Location → Location services → Timeline → Export Timeline data → Continue → choose a folder → Save. On iOS: Open Google Maps → tap your profile picture → Settings → Location & Privacy → Export Timeline data → Save to Files. If you already have an archive, extract the location JSON files (Records.json or monthly Semantic Location History files) and select them here."
       },
       {
         "name": "Upload your JSON files",
@@ -41,27 +41,26 @@
   },
   "exportData": {
     "title": "Don't have your data yet? Here's how to export it",
-    "intro": "You can export your Google Timeline data using one of the following methods. If one of them doesn't work, try another.",
-    "warning": "Unfortunately, some users might not be able to export their location data due to how Google went with transition to new location storage policies.",
+    "intro": "Export from the phone that contains your Timeline. You can also use an older Google Takeout archive if you already have one.",
+    "warning": "A new Google Takeout export often no longer includes Timeline data. If your history is missing on the phone, check for a backup or an older export.",
     "converterHint": "Already have your export? You can also convert it to GPX, KML, or GeoJSON with the free [Google Timeline Converter](/tools/google-timeline-converter/).",
     "methods": [
       {
-        "title": "Google Takeout:",
-        "steps": [
-          "Visit [takeout.google.com](https://takeout.google.com/) → Choose Location History (Timeline) → Export",
-          "This way might not work for everyone because Google changed the way location data is being stored and exported. More details in our [blog](https://dawarich.app/blog/migrating-from-google-location-history-to-dawarich)."
-        ]
-      },
-      {
         "title": "On Android:",
         "steps": [
-          "Open Google Maps → Settings → Location → Location Services → Timeline → Export Timeline"
+          "Open your phone's Settings app (not Google Maps) → Location → Location services → Timeline → Export Timeline data → Continue → choose a folder → Save."
         ]
       },
       {
         "title": "On iOS:",
         "steps": [
-          "Open Google Maps → Settings → Personal Content → Export Timeline data"
+          "Open Google Maps → tap your profile picture → Settings → Location & Privacy → Export Timeline data → Save to Files."
+        ]
+      },
+      {
+        "title": "Existing Google Takeout archive:",
+        "steps": [
+          "If you already have an archive, extract the location JSON files (Records.json or monthly Semantic Location History files) and select them here."
         ]
       }
     ]
@@ -94,11 +93,11 @@
     },
     {
       "q": "How can I view my Google Timeline on the web again?",
-      "a": "Export your Timeline data from your phone (Google Maps → Settings → Location → Timeline → Export Timeline data) or from Google Takeout, then upload the JSON files to this visualizer. You get a web-based timeline again — calendar, map, and day-by-day details — with no Google account needed. To keep a permanent, always-up-to-date timeline, you can import the same files into Dawarich."
+      "a": "Export your Timeline from your phone using the instructions above, or select the JSON files from an older Google Takeout archive. You get a web-based timeline again — calendar, map, and day-by-day details — with no Google account needed. To keep a permanent, always-up-to-date timeline, you can import the same files into Dawarich."
     },
     {
       "q": "How do I export my Google Timeline data?",
-      "a": "There are three methods: (1) Google Takeout at takeout.google.com — select Location History and export, though this no longer works for everyone. (2) On Android: Google Maps → Settings → Location → Location Services → Timeline → Export Timeline. (3) On iOS: Google Maps → Settings → Personal Content → Export Timeline data. We recommend trying all methods and exporting as soon as possible."
+      "a": "On Android: Open your phone's Settings app (not Google Maps) → Location → Location services → Timeline → Export Timeline data → Continue → choose a folder → Save. On iOS: Open Google Maps → tap your profile picture → Settings → Location & Privacy → Export Timeline data → Save to Files. If you already have an archive, extract the location JSON files (Records.json or monthly Semantic Location History files) and select them here."
     },
     {
       "q": "Can I visualize years of location data at once?",
@@ -215,5 +214,9 @@
         "Read more: [How we built this visualizer](/blog/building-a-privacy-first-google-timeline-visualizer) | [Migrating from Google Location History](/blog/migrating-from-google-location-history-to-dawarich)"
       ]
     }
-  ]
+  ],
+  "travelRecap": {
+    "title": "Make a travel recap video",
+    "body": "Use your Timeline file in the free Route Video Maker and download a vertical MP4. No account needed."
+  }
 }

@@ -26,7 +26,7 @@
     "steps": [
       {
         "name": "Wyeksportuj dane Google Timeline",
-        "text": "Wejdź na takeout.google.com, wybierz Historię lokalizacji (oś czasu) i wyeksportuj. Możesz też na Android: Google Maps → Ustawienia → Lokalizacja → Oś czasu → Eksportuj. Na iOS: Google Maps → Ustawienia → Treści osobiste → Eksportuj dane osi czasu."
+        "text": "Na Androidzie: Otwórz Ustawienia telefonu (nie Google Maps) → Lokalizacja → Usługi lokalizacyjne → Oś czasu → Eksportuj dane osi czasu → Dalej → Wybierz folder → Zapisz. Na iOS: Otwórz Google Maps → Dotknij zdjęcia profilowego → Ustawienia → Lokalizacja i prywatność → Eksportuj dane osi czasu → Zapisz w Plikach. Jeśli masz już archiwum, rozpakuj pliki JSON z lokalizacjami (Records.json lub miesięczne pliki Semantic Location History) i wybierz je tutaj."
       },
       {
         "name": "Dodaj pliki JSON",
@@ -41,27 +41,26 @@
   },
   "exportData": {
     "title": "Nie masz jeszcze danych? Tak je wyeksportujesz",
-    "intro": "Możesz wyeksportować dane Google Timeline jedną z poniższych metod. Jeśli jedna nie działa, spróbuj innej.",
-    "warning": "Niestety niektórzy użytkownicy mogą nie mieć możliwości eksportu danych lokalizacji ze względu na sposób, w jaki Google przeprowadziło zmianę zasad ich przechowywania.",
+    "intro": "Wyeksportuj dane z telefonu, na którym jest zapisana oś czasu. Możesz także użyć starszego archiwum Google Takeout, jeśli już je masz.",
+    "warning": "Nowy eksport Google Takeout często nie zawiera już danych osi czasu. Jeśli historii nie ma na telefonie, poszukaj kopii zapasowej lub starszego eksportu.",
     "converterHint": "Masz już eksport? Możesz też przekonwertować go na GPX, KML lub GeoJSON za pomocą darmowego [konwertera Google Timeline](/tools/google-timeline-converter/).",
     "methods": [
       {
-        "title": "Google Takeout:",
-        "steps": [
-          "Wejdź na [takeout.google.com](https://takeout.google.com/) → Wybierz Historię lokalizacji (oś czasu) → Eksportuj",
-          "Ta metoda może nie działać u wszystkich, ponieważ Google zmieniło sposób przechowywania i eksportowania danych lokalizacji. Więcej szczegółów na naszym [blogu](https://dawarich.app/blog/migrating-from-google-location-history-to-dawarich)."
-        ]
-      },
-      {
         "title": "Na Android:",
         "steps": [
-          "Otwórz Google Maps → Ustawienia → Lokalizacja → Usługi lokalizacyjne → Oś czasu → Eksportuj oś czasu"
+          "Otwórz Ustawienia telefonu (nie Google Maps) → Lokalizacja → Usługi lokalizacyjne → Oś czasu → Eksportuj dane osi czasu → Dalej → Wybierz folder → Zapisz."
         ]
       },
       {
         "title": "Na iOS:",
         "steps": [
-          "Otwórz Google Maps → Ustawienia → Treści osobiste → Eksportuj dane osi czasu"
+          "Otwórz Google Maps → Dotknij zdjęcia profilowego → Ustawienia → Lokalizacja i prywatność → Eksportuj dane osi czasu → Zapisz w Plikach."
+        ]
+      },
+      {
+        "title": "Istniejące archiwum Google Takeout:",
+        "steps": [
+          "Jeśli masz już archiwum, rozpakuj pliki JSON z lokalizacjami (Records.json lub miesięczne pliki Semantic Location History) i wybierz je tutaj."
         ]
       }
     ]
@@ -94,11 +93,11 @@
     },
     {
       "q": "Jak ponownie zobaczyć Google Timeline w przeglądarce?",
-      "a": "Wyeksportuj dane osi czasu z telefonu (Google Maps → Ustawienia → Lokalizacja → Oś czasu → Eksportuj dane osi czasu) lub z Google Takeout, a następnie dodaj pliki JSON do tej wizualizacji. Znów otrzymasz oś czasu w przeglądarce — kalendarz, mapę i szczegóły każdego dnia — bez konta Google. Aby zachować stałą, zawsze aktualną oś czasu, możesz zaimportować te same pliki do Dawarich."
+      "a": "Wyeksportuj oś czasu z telefonu zgodnie z instrukcją powyżej albo wybierz pliki JSON ze starszego archiwum Google Takeout. Znów otrzymasz oś czasu w przeglądarce — kalendarz, mapę i szczegóły każdego dnia — bez konta Google. Aby zachować stałą, zawsze aktualną oś czasu, możesz zaimportować te same pliki do Dawarich."
     },
     {
       "q": "Jak wyeksportować dane Google Timeline?",
-      "a": "Są trzy metody: (1) Google Takeout na takeout.google.com — wybierz Historię lokalizacji i wyeksportuj, choć nie działa to już u wszystkich. (2) Na Android: Google Maps → Ustawienia → Lokalizacja → Usługi lokalizacyjne → Oś czasu → Eksportuj oś czasu. (3) Na iOS: Google Maps → Ustawienia → Treści osobiste → Eksportuj dane osi czasu. Zalecamy wypróbowanie wszystkich metod i jak najszybszy eksport."
+      "a": "Na Androidzie: Otwórz Ustawienia telefonu (nie Google Maps) → Lokalizacja → Usługi lokalizacyjne → Oś czasu → Eksportuj dane osi czasu → Dalej → Wybierz folder → Zapisz. Na iOS: Otwórz Google Maps → Dotknij zdjęcia profilowego → Ustawienia → Lokalizacja i prywatność → Eksportuj dane osi czasu → Zapisz w Plikach. Jeśli masz już archiwum, rozpakuj pliki JSON z lokalizacjami (Records.json lub miesięczne pliki Semantic Location History) i wybierz je tutaj."
     },
     {
       "q": "Czy mogę wyświetlić dane lokalizacji z wielu lat naraz?",
@@ -215,5 +214,9 @@
         "Czytaj dalej: [Jak zbudowaliśmy tę wizualizację](/blog/building-a-privacy-first-google-timeline-visualizer) | [Migracja z historii lokalizacji Google](/blog/migrating-from-google-location-history-to-dawarich)"
       ]
     }
-  ]
+  ],
+  "travelRecap": {
+    "title": "Stwórz film z podróży",
+    "body": "Użyj pliku osi czasu w darmowym Route Video Maker i pobierz pionowy MP4. Bez konta."
+  }
 }

@@ -357,6 +357,12 @@ export default function TimelineVisualizer() {
           </div>
           <div className={styles.uploadRow}>
             <FileUploader onFilesLoaded={handleFilesLoaded} onClear={handleClear} />
+            <div className={styles.travelRecap}>
+              <SmartLink href="/tools/route-video-maker/" className={styles.travelRecapLink}>
+                {content.travelRecap.title}
+              </SmartLink>
+              <span>{content.travelRecap.body}</span>
+            </div>
             {!isShowingSample && points.length > 0 && (
               <div className={styles.saveToAccountSection}>
                 <p className={styles.saveToAccountIntro}>
@@ -389,19 +395,14 @@ export default function TimelineVisualizer() {
                     {content.exportData.warning}
                   </p>
                   <div className={styles.instructionsList}>
-                    <div className={styles.instructionItem}>
-                      <strong>{content.exportData.methods[0].title}</strong>
-                      <p><RichText text={content.exportData.methods[0].steps[0]} /></p>
-                      <p><RichText text={content.exportData.methods[0].steps[1]} /></p>
-                    </div>
-                    <div className={styles.instructionItem}>
-                      <strong>{content.exportData.methods[1].title}</strong>
-                      <p>{content.exportData.methods[1].steps[0]}</p>
-                    </div>
-                    <div className={styles.instructionItem}>
-                      <strong>{content.exportData.methods[2].title}</strong>
-                      <p>{content.exportData.methods[2].steps[0]}</p>
-                    </div>
+                    {content.exportData.methods.map((method) => (
+                      <div className={styles.instructionItem} key={method.title}>
+                        <strong>{method.title}</strong>
+                        {method.steps.map((step, index) => (
+                          <p key={index}><RichText text={step} /></p>
+                        ))}
+                      </div>
+                    ))}
                   </div>
                   <p>
                     <RichText text={content.exportData.converterHint} />

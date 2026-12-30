@@ -45,6 +45,24 @@
   margin-bottom: 1rem;
 }
 
+.exportGuide {
+  margin-bottom: 1rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 8px;
+  background: var(--ifm-color-emphasis-100);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.exportGuide summary {
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+  cursor: pointer;
+}
+.exportGuide p {
+  margin: 0.5rem 0 0;
+}
+
 .toolbarStatus {
   display: flex;
   align-items: center;

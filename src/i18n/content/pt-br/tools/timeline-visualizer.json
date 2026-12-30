@@ -26,7 +26,7 @@
     "steps": [
       {
         "name": "Exporte seus dados do Google Timeline",
-        "text": "Acesse takeout.google.com, selecione Histórico de localização (Linha do tempo) e exporte. Ou, no Android: Google Maps → Configurações → Localização → Linha do tempo → Exportar. No iOS: Google Maps → Configurações → Conteúdo pessoal → Exportar dados da linha do tempo."
+        "text": "No Android: Abra as Configurações do celular (não o Google Maps) → Localização → Serviços de localização → Linha do tempo → Exportar dados da linha do tempo → Continuar → Escolha uma pasta → Salvar. No iOS: Abra o Google Maps → Toque na foto de perfil → Configurações → Localização e privacidade → Exportar dados da linha do tempo → Salvar em Arquivos. Se já tiver um arquivo, extraia os JSON de localização (Records.json ou os arquivos mensais de Semantic Location History) e selecione-os aqui."
       },
       {
         "name": "Carregue seus arquivos JSON",
@@ -41,27 +41,26 @@
   },
   "exportData": {
     "title": "Ainda não tem seus dados? Veja como exportá-los",
-    "intro": "Você pode exportar seus dados do Google Timeline usando um dos métodos a seguir. Se um deles não funcionar, tente outro.",
-    "warning": "Infelizmente, alguns usuários podem não conseguir exportar seus dados de localização devido à forma como o Google fez a transição para as novas políticas de armazenamento de localização.",
+    "intro": "Exporte pelo celular onde sua linha do tempo está armazenada. Você também pode usar um arquivo antigo do Google Takeout, se já tiver um.",
+    "warning": "Uma nova exportação do Google Takeout muitas vezes não inclui mais os dados da linha do tempo. Se seu histórico não estiver no celular, procure um backup ou uma exportação antiga.",
     "converterHint": "Já tem sua exportação? Você também pode convertê-la para GPX, KML ou GeoJSON com o [Conversor do Google Timeline](/tools/google-timeline-converter/) gratuito.",
     "methods": [
       {
-        "title": "Google Takeout:",
-        "steps": [
-          "Acesse [takeout.google.com](https://takeout.google.com/) → Escolha Histórico de localização (Linha do tempo) → Exportar",
-          "Este método pode não funcionar para todos, pois o Google mudou a forma como os dados de localização são armazenados e exportados. Saiba mais no nosso [blog](https://dawarich.app/blog/migrating-from-google-location-history-to-dawarich)."
-        ]
-      },
-      {
         "title": "No Android:",
         "steps": [
-          "Abra o Google Maps → Configurações → Localização → Serviços de localização → Linha do tempo → Exportar linha do tempo"
+          "Abra as Configurações do celular (não o Google Maps) → Localização → Serviços de localização → Linha do tempo → Exportar dados da linha do tempo → Continuar → Escolha uma pasta → Salvar."
         ]
       },
       {
         "title": "No iOS:",
         "steps": [
-          "Abra o Google Maps → Configurações → Conteúdo pessoal → Exportar dados da linha do tempo"
+          "Abra o Google Maps → Toque na foto de perfil → Configurações → Localização e privacidade → Exportar dados da linha do tempo → Salvar em Arquivos."
+        ]
+      },
+      {
+        "title": "Arquivo existente do Google Takeout:",
+        "steps": [
+          "Se já tiver um arquivo, extraia os JSON de localização (Records.json ou os arquivos mensais de Semantic Location History) e selecione-os aqui."
         ]
       }
     ]
@@ -94,11 +93,11 @@
     },
     {
       "q": "Como posso voltar a ver meu Google Timeline na web?",
-      "a": "Exporte os dados da linha do tempo pelo celular (Google Maps → Configurações → Localização → Linha do tempo → Exportar dados da linha do tempo) ou pelo Google Takeout e carregue os arquivos JSON neste visualizador. Você volta a ter uma linha do tempo na web — calendário, mapa e detalhes de cada dia — sem precisar de uma conta Google. Para manter uma linha do tempo permanente e sempre atualizada, você pode importar os mesmos arquivos no Dawarich."
+      "a": "Exporte a linha do tempo pelo celular seguindo os passos acima ou selecione os arquivos JSON de um arquivo antigo do Google Takeout. Você volta a ter uma linha do tempo na web — calendário, mapa e detalhes de cada dia — sem precisar de uma conta Google. Para manter uma linha do tempo permanente e sempre atualizada, você pode importar os mesmos arquivos no Dawarich."
     },
     {
       "q": "Como exporto meus dados do Google Timeline?",
-      "a": "Há três métodos: (1) Google Takeout em takeout.google.com — selecione Histórico de localização e exporte, embora isso não funcione mais para todos. (2) No Android: Google Maps → Configurações → Localização → Serviços de localização → Linha do tempo → Exportar linha do tempo. (3) No iOS: Google Maps → Configurações → Conteúdo pessoal → Exportar dados da linha do tempo. Recomendamos tentar todos os métodos e exportar o quanto antes."
+      "a": "No Android: Abra as Configurações do celular (não o Google Maps) → Localização → Serviços de localização → Linha do tempo → Exportar dados da linha do tempo → Continuar → Escolha uma pasta → Salvar. No iOS: Abra o Google Maps → Toque na foto de perfil → Configurações → Localização e privacidade → Exportar dados da linha do tempo → Salvar em Arquivos. Se já tiver um arquivo, extraia os JSON de localização (Records.json ou os arquivos mensais de Semantic Location History) e selecione-os aqui."
     },
     {
       "q": "Posso visualizar anos de dados de localização de uma vez?",
@@ -215,5 +214,9 @@
         "Saiba mais: [Como criamos este visualizador](/blog/building-a-privacy-first-google-timeline-visualizer) | [Migrando do histórico de localização do Google](/blog/migrating-from-google-location-history-to-dawarich)"
       ]
     }
-  ]
+  ],
+  "travelRecap": {
+    "title": "Crie um vídeo dos seus trajetos",
+    "body": "Use seu arquivo da linha do tempo no Route Video Maker gratuito e baixe um MP4 vertical. Não precisa de conta."
+  }
 }

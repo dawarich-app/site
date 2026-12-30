@@ -26,7 +26,7 @@
     "steps": [
       {
         "name": "Exportez vos données Google Timeline",
-        "text": "Rendez-vous sur takeout.google.com, sélectionnez Historique des positions (Chronologie) et exportez. Sur Android : Google Maps → Paramètres → Localisation → Chronologie → Exporter. Sur iOS : Google Maps → Paramètres → Contenu personnel → Exporter les données de chronologie."
+        "text": "Sur Android : Ouvrez les paramètres du téléphone (pas Google Maps) → Localisation → Services de localisation → Chronologie → Exporter les données de chronologie → Continuer → Choisir un dossier → Enregistrer. Sur iOS : Ouvrez Google Maps → Touchez votre photo de profil → Paramètres → Localisation et confidentialité → Exporter les données de chronologie → Enregistrer dans Fichiers. Si vous avez déjà une archive, extrayez les fichiers JSON de localisation (Records.json ou les fichiers mensuels Semantic Location History) et sélectionnez-les ici."
       },
       {
         "name": "Ajoutez vos fichiers JSON",
@@ -41,27 +41,26 @@
   },
   "exportData": {
     "title": "Vous n’avez pas encore vos données ? Voici comment les exporter",
-    "intro": "Vous pouvez exporter vos données Google Timeline avec l’une des méthodes suivantes. Si l’une ne fonctionne pas, essayez-en une autre.",
-    "warning": "Malheureusement, il se peut que certains utilisateurs ne puissent pas exporter leurs données de localisation en raison de la manière dont Google a mené la transition vers ses nouvelles règles de stockage.",
+    "intro": "Exportez depuis le téléphone qui contient votre chronologie. Vous pouvez aussi utiliser une ancienne archive Google Takeout si vous en avez déjà une.",
+    "warning": "Un nouvel export Google Takeout ne contient souvent plus les données de chronologie. Si l’historique manque sur le téléphone, cherchez une sauvegarde ou un ancien export.",
     "converterHint": "Vous avez déjà votre export ? Vous pouvez aussi le convertir en GPX, KML ou GeoJSON avec le [convertisseur Google Timeline](/tools/google-timeline-converter/) gratuit.",
     "methods": [
       {
-        "title": "Google Takeout :",
-        "steps": [
-          "Rendez-vous sur [takeout.google.com](https://takeout.google.com/) → Choisissez Historique des positions (Chronologie) → Exportez",
-          "Cette méthode peut ne pas fonctionner pour tout le monde, car Google a changé le stockage et l’exportation des données de localisation. Plus de détails sur notre [blog](https://dawarich.app/blog/migrating-from-google-location-history-to-dawarich)."
-        ]
-      },
-      {
         "title": "Sur Android :",
         "steps": [
-          "Ouvrez Google Maps → Paramètres → Localisation → Services de localisation → Chronologie → Exporter la chronologie"
+          "Ouvrez les paramètres du téléphone (pas Google Maps) → Localisation → Services de localisation → Chronologie → Exporter les données de chronologie → Continuer → Choisir un dossier → Enregistrer."
         ]
       },
       {
         "title": "Sur iOS :",
         "steps": [
-          "Ouvrez Google Maps → Paramètres → Contenu personnel → Exporter les données de chronologie"
+          "Ouvrez Google Maps → Touchez votre photo de profil → Paramètres → Localisation et confidentialité → Exporter les données de chronologie → Enregistrer dans Fichiers."
+        ]
+      },
+      {
+        "title": "Archive Google Takeout existante :",
+        "steps": [
+          "Si vous avez déjà une archive, extrayez les fichiers JSON de localisation (Records.json ou les fichiers mensuels Semantic Location History) et sélectionnez-les ici."
         ]
       }
     ]
@@ -94,11 +93,11 @@
     },
     {
       "q": "Comment revoir ma Google Timeline sur le web ?",
-      "a": "Exportez vos données de chronologie depuis votre téléphone (Google Maps → Paramètres → Localisation → Chronologie → Exporter les données de chronologie) ou Google Takeout, puis ajoutez les fichiers JSON à ce visualiseur. Vous retrouvez une chronologie web avec calendrier, carte et détail jour par jour, sans compte Google. Pour conserver une chronologie permanente et toujours à jour, vous pouvez importer ces mêmes fichiers dans Dawarich."
+      "a": "Exportez votre chronologie depuis votre téléphone en suivant les étapes ci-dessus ou sélectionnez les fichiers JSON d’une ancienne archive Google Takeout. Vous retrouvez une chronologie web avec calendrier, carte et détail jour par jour, sans compte Google. Pour conserver une chronologie permanente et toujours à jour, vous pouvez importer ces mêmes fichiers dans Dawarich."
     },
     {
       "q": "Comment exporter mes données Google Timeline ?",
-      "a": "Trois méthodes sont disponibles : (1) Google Takeout sur takeout.google.com : sélectionnez Historique des positions et exportez, même si cela ne fonctionne plus pour tout le monde. (2) Sur Android : Google Maps → Paramètres → Localisation → Services de localisation → Chronologie → Exporter la chronologie. (3) Sur iOS : Google Maps → Paramètres → Contenu personnel → Exporter les données de chronologie. Nous vous recommandons d’essayer toutes les méthodes et d’exporter au plus vite."
+      "a": "Sur Android : Ouvrez les paramètres du téléphone (pas Google Maps) → Localisation → Services de localisation → Chronologie → Exporter les données de chronologie → Continuer → Choisir un dossier → Enregistrer. Sur iOS : Ouvrez Google Maps → Touchez votre photo de profil → Paramètres → Localisation et confidentialité → Exporter les données de chronologie → Enregistrer dans Fichiers. Si vous avez déjà une archive, extrayez les fichiers JSON de localisation (Records.json ou les fichiers mensuels Semantic Location History) et sélectionnez-les ici."
     },
     {
       "q": "Puis-je visualiser des années de données à la fois ?",
@@ -215,5 +214,9 @@
         "Pour en savoir plus : [Comment nous avons créé ce visualiseur](/blog/building-a-privacy-first-google-timeline-visualizer) | [Migrer depuis l’historique de localisation Google](/blog/migrating-from-google-location-history-to-dawarich)"
       ]
     }
-  ]
+  ],
+  "travelRecap": {
+    "title": "Créez une vidéo de vos voyages",
+    "body": "Utilisez votre fichier de chronologie dans le Route Video Maker gratuit et téléchargez un MP4 vertical. Aucun compte nécessaire."
+  }
 }

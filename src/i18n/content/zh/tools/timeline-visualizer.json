@@ -26,7 +26,7 @@
     "steps": [
       {
         "name": "导出您的 Google Timeline 数据",
-        "text": "访问 takeout.google.com，选择位置历史（时间线）并导出。也可以在 Android 上操作：Google Maps → 设置 → 位置 → 时间线 → 导出。在 iOS 上：Google Maps → 设置 → 个人内容 → 导出时间线数据。"
+        "text": "Android：打开手机的系统设置（而非 Google Maps）→ 位置 → 位置服务 → 时间线 → 导出时间线数据 → 继续 → 选择文件夹 → 保存。 iOS：打开 Google Maps → 点击头像 → 设置 → 位置和隐私 → 导出时间线数据 → 存储到“文件”。 如果已有归档，请解压位置 JSON 文件（Records.json 或按月划分的 Semantic Location History 文件），然后在此选择。"
       },
       {
         "name": "上传您的 JSON 文件",
@@ -41,27 +41,26 @@
   },
   "exportData": {
     "title": "还没有数据？以下是导出方法",
-    "intro": "您可以通过以下任一方法导出 Google Timeline 数据。如果其中一种不适用，请尝试其他方法。",
-    "warning": "遗憾的是，由于 Google 在迁移至新位置存储政策时的处理方式，部分用户可能无法导出位置数据。",
+    "intro": "请从保存了时间线的手机导出数据。如果已经有旧的 Google Takeout 归档，也可以使用。",
+    "warning": "新的 Google Takeout 导出通常不再包含时间线数据。如果手机上找不到历史记录，请查找备份或旧的导出文件。",
     "converterHint": "已有导出文件？您也可以使用免费的 [Google Timeline 转换器](/tools/google-timeline-converter/) 将其转换为 GPX、KML 或 GeoJSON。",
     "methods": [
       {
-        "title": "Google Takeout：",
-        "steps": [
-          "访问 [takeout.google.com](https://takeout.google.com/) → 选择位置历史（时间线）→ 导出",
-          "由于 Google 更改了位置数据的存储和导出方式，此方法可能不适用于所有人。更多详情请参阅我们的[博客](https://dawarich.app/blog/migrating-from-google-location-history-to-dawarich)。"
-        ]
-      },
-      {
         "title": "在 Android 上：",
         "steps": [
-          "打开 Google Maps → 设置 → 位置 → 位置服务 → 时间线 → 导出时间线"
+          "打开手机的系统设置（而非 Google Maps）→ 位置 → 位置服务 → 时间线 → 导出时间线数据 → 继续 → 选择文件夹 → 保存。"
         ]
       },
       {
         "title": "在 iOS 上：",
         "steps": [
-          "打开 Google Maps → 设置 → 个人内容 → 导出时间线数据"
+          "打开 Google Maps → 点击头像 → 设置 → 位置和隐私 → 导出时间线数据 → 存储到“文件”。"
+        ]
+      },
+      {
+        "title": "现有的 Google Takeout 归档：",
+        "steps": [
+          "如果已有归档，请解压位置 JSON 文件（Records.json 或按月划分的 Semantic Location History 文件），然后在此选择。"
         ]
       }
     ]
@@ -94,11 +93,11 @@
     },
     {
       "q": "如何重新在网页上查看我的 Google Timeline？",
-      "a": "从手机（Google Maps → 设置 → 位置 → 时间线 → 导出时间线数据）或 Google Takeout 导出时间线数据，然后将 JSON 文件上传到此可视化工具。无需 Google 账号，即可重新获得网页版时间线，查看日历、地图和逐日详情。若希望永久保存并持续更新时间线，您可以将相同文件导入 Dawarich。"
+      "a": "按照上方步骤从手机导出时间线，或选择旧 Google Takeout 归档中的 JSON 文件。无需 Google 账号，即可重新获得网页版时间线，查看日历、地图和逐日详情。若希望永久保存并持续更新时间线，您可以将相同文件导入 Dawarich。"
     },
     {
       "q": "如何导出我的 Google Timeline 数据？",
-      "a": "有三种方法：(1) 访问 takeout.google.com 的 Google Takeout，选择位置历史并导出，但此方法已不适用于所有人。(2) 在 Android 上：Google Maps → 设置 → 位置 → 位置服务 → 时间线 → 导出时间线。(3) 在 iOS 上：Google Maps → 设置 → 个人内容 → 导出时间线数据。我们建议尝试所有方法，并尽快导出。"
+      "a": "Android：打开手机的系统设置（而非 Google Maps）→ 位置 → 位置服务 → 时间线 → 导出时间线数据 → 继续 → 选择文件夹 → 保存。 iOS：打开 Google Maps → 点击头像 → 设置 → 位置和隐私 → 导出时间线数据 → 存储到“文件”。 如果已有归档，请解压位置 JSON 文件（Records.json 或按月划分的 Semantic Location History 文件），然后在此选择。"
     },
     {
       "q": "可以一次可视化查看多年的位置数据吗？",
@@ -215,5 +214,9 @@
         "延伸阅读：[我们如何构建此可视化工具](/blog/building-a-privacy-first-google-timeline-visualizer) | [从 Google 位置历史迁移](/blog/migrating-from-google-location-history-to-dawarich)"
       ]
     }
-  ]
+  ],
+  "travelRecap": {
+    "title": "制作旅行回顾视频",
+    "body": "在免费的 Route Video Maker 中使用时间线文件，下载竖屏 MP4。无需注册账号。"
+  }
 }

@@ -26,7 +26,7 @@
     "steps": [
       {
         "name": "Exporta tus datos de Google Timeline",
-        "text": "Visita takeout.google.com, selecciona Historial de ubicaciones (Cronología) y exporta. En Android también puedes ir a Google Maps → Ajustes → Ubicación → Cronología → Exportar. En iOS: Google Maps → Ajustes → Contenido personal → Exportar datos de la cronología."
+        "text": "En Android: Abre Ajustes del teléfono (no Google Maps) → Ubicación → Servicios de ubicación → Cronología → Exportar datos de la cronología → Continuar → Elige una carpeta → Guardar. En iOS: Abre Google Maps → Toca tu foto de perfil → Ajustes → Ubicación y privacidad → Exportar datos de la cronología → Guardar en Archivos. Si ya tienes un archivo, extrae los JSON de ubicación (Records.json o los archivos mensuales de Semantic Location History) y selecciónalos aquí."
       },
       {
         "name": "Carga tus archivos JSON",
@@ -41,27 +41,26 @@
   },
   "exportData": {
     "title": "¿Aún no tienes tus datos? Así puedes exportarlos",
-    "intro": "Puedes exportar tus datos de Google Timeline con uno de los siguientes métodos. Si uno no funciona, prueba otro.",
-    "warning": "Lamentablemente, es posible que algunos usuarios no puedan exportar sus datos de ubicación por la forma en que Google llevó a cabo la transición a sus nuevas políticas de almacenamiento de ubicaciones.",
+    "intro": "Exporta desde el teléfono donde está guardada tu cronología. También puedes usar un archivo antiguo de Google Takeout si ya lo tienes.",
+    "warning": "Una nueva exportación de Google Takeout suele no incluir datos de cronología. Si no encuentras tu historial en el teléfono, busca una copia de seguridad o una exportación anterior.",
     "converterHint": "¿Ya tienes tu exportación? También puedes convertirla a GPX, KML o GeoJSON con el [conversor de Google Timeline](/tools/google-timeline-converter/) gratuito.",
     "methods": [
       {
-        "title": "Google Takeout:",
-        "steps": [
-          "Visita [takeout.google.com](https://takeout.google.com/) → Elige Historial de ubicaciones (Cronología) → Exportar",
-          "Este método puede no funcionar para todo el mundo porque Google cambió la forma de almacenar y exportar los datos de ubicación. Encontrarás más detalles en nuestro [blog](https://dawarich.app/blog/migrating-from-google-location-history-to-dawarich)."
-        ]
-      },
-      {
         "title": "En Android:",
         "steps": [
-          "Abre Google Maps → Ajustes → Ubicación → Servicios de ubicación → Cronología → Exportar cronología"
+          "Abre Ajustes del teléfono (no Google Maps) → Ubicación → Servicios de ubicación → Cronología → Exportar datos de la cronología → Continuar → Elige una carpeta → Guardar."
         ]
       },
       {
         "title": "En iOS:",
         "steps": [
-          "Abre Google Maps → Ajustes → Contenido personal → Exportar datos de la cronología"
+          "Abre Google Maps → Toca tu foto de perfil → Ajustes → Ubicación y privacidad → Exportar datos de la cronología → Guardar en Archivos."
+        ]
+      },
+      {
+        "title": "Archivo existente de Google Takeout:",
+        "steps": [
+          "Si ya tienes un archivo, extrae los JSON de ubicación (Records.json o los archivos mensuales de Semantic Location History) y selecciónalos aquí."
         ]
       }
     ]
@@ -94,11 +93,11 @@
     },
     {
       "q": "¿Cómo puedo volver a ver mi Google Timeline en la web?",
-      "a": "Exporta tus datos de cronología desde el teléfono (Google Maps → Ajustes → Ubicación → Cronología → Exportar datos de la cronología) o desde Google Takeout y carga los archivos JSON en este visualizador. Volverás a tener una cronología en la web, con calendario, mapa y detalles día a día, sin necesidad de una cuenta de Google. Para mantener una cronología permanente y siempre actualizada, puedes importar los mismos archivos en Dawarich."
+      "a": "Exporta tu cronología desde el teléfono siguiendo los pasos anteriores o selecciona los archivos JSON de un archivo antiguo de Google Takeout. Volverás a tener una cronología en la web, con calendario, mapa y detalles día a día, sin necesidad de una cuenta de Google. Para mantener una cronología permanente y siempre actualizada, puedes importar los mismos archivos en Dawarich."
     },
     {
       "q": "¿Cómo exporto mis datos de Google Timeline?",
-      "a": "Hay tres métodos: (1) Google Takeout en takeout.google.com: selecciona Historial de ubicaciones y exporta, aunque ya no funciona para todo el mundo. (2) En Android: Google Maps → Ajustes → Ubicación → Servicios de ubicación → Cronología → Exportar cronología. (3) En iOS: Google Maps → Ajustes → Contenido personal → Exportar datos de la cronología. Te recomendamos probar todos los métodos y exportar cuanto antes."
+      "a": "En Android: Abre Ajustes del teléfono (no Google Maps) → Ubicación → Servicios de ubicación → Cronología → Exportar datos de la cronología → Continuar → Elige una carpeta → Guardar. En iOS: Abre Google Maps → Toca tu foto de perfil → Ajustes → Ubicación y privacidad → Exportar datos de la cronología → Guardar en Archivos. Si ya tienes un archivo, extrae los JSON de ubicación (Records.json o los archivos mensuales de Semantic Location History) y selecciónalos aquí."
     },
     {
       "q": "¿Puedo visualizar años de datos de ubicación a la vez?",
@@ -215,5 +214,9 @@
         "Más información: [Cómo creamos este visualizador](/blog/building-a-privacy-first-google-timeline-visualizer) | [Migrar desde el historial de ubicaciones de Google](/blog/migrating-from-google-location-history-to-dawarich)"
       ]
     }
-  ]
+  ],
+  "travelRecap": {
+    "title": "Crea un vídeo de tus viajes",
+    "body": "Usa tu archivo de cronología en el Route Video Maker gratuito y descarga un MP4 vertical. No necesitas una cuenta."
+  }
 }

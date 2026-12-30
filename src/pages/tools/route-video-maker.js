@@ -32,6 +32,12 @@ const BERLIN_FALLBACK_BOUNDS = [
 
 const EMPTY_TRACK = { type: 'FeatureCollection', features: [] };
 
+const googleTimelineExport = {
+  android: "Open your phone's Settings app (not Google Maps) → Location → Location services → Timeline → Export Timeline data → Continue → choose a folder → Save.",
+  ios: 'Open Google Maps → tap your profile picture → Settings → Location & Privacy → Export Timeline data → Save to Files.',
+  archive: 'If you already have an older Google Takeout archive, extract the location JSON files (Records.json or monthly Semantic Location History files). A new Takeout export often no longer includes Timeline data.',
+};
+
 const faqItems = [
   {
     question: 'How do I make a video from my GPS track?',
@@ -66,7 +72,7 @@ const faqItems = [
   {
     question: 'Can I make a video from my Google Maps Timeline?',
     answer:
-      'Yes — export your Timeline from the Google Maps app (Settings → Personal content → Export Timeline data) or via Google Takeout, then drop the JSON file here. The video plays your travel history day by day with dates and distance. To inspect the data first, try the Google Timeline Visualizer; to convert it into other formats, the Google Timeline Converter.',
+      `Yes. On Android: ${googleTimelineExport.android} On iOS: ${googleTimelineExport.ios} ${googleTimelineExport.archive} Select the JSON file here, choose a format and render your route video. Files over 100 MB must be split first. Review the preview for places you want to keep private before sharing. To inspect the data first, try the Google Timeline Visualizer.`,
   },
   {
     question: 'Is this an alternative to apps like Relive?',
@@ -363,6 +369,14 @@ export default function RouteVideoMaker() {
               />
             </div>
           </div>
+
+          <details className={styles.exportGuide}>
+            <summary>Making a travel recap from Google Maps? Export your Timeline</summary>
+            <p><strong>Android:</strong> {googleTimelineExport.android}</p>
+            <p><strong>iPhone and iPad:</strong> {googleTimelineExport.ios}</p>
+            <p>{googleTimelineExport.archive}</p>
+            <p>Choose your JSON file above and select the vertical format for Reels or Stories. Files over 100 MB must be split first. Before sharing, review the preview for places you want to keep private.</p>
+          </details>
 
           {isLoading && <p className={styles.loadingNote}>Processing files…</p>}
           {error && (
