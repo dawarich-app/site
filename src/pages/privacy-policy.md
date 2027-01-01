@@ -10,7 +10,15 @@ import CookiePreferences from '@site/src/components/CookiePreferences';
 We don't sell your data, don't train AI on it, and don't share it beyond the processors listed below. Most of our processors are in the EU.
 :::
 
-This policy applies to the Dawarich SaaS at `dawarich.app`, the hosted tier, and the iOS and Android apps when connected to our SaaS. If you self-host, no data reaches us and you are the sole controller.
+This policy applies to the Dawarich SaaS at `dawarich.app`, the hosted tier, and the iOS and Android apps when connected to our SaaS. If you self-host, your server holds your location history. Its administrator chooses which external services receive data. Connecting to a service operated by us can send us data even if you have no Dawarich Cloud account.
+
+### Optional ChibiGeo access on self-hosted servers
+
+On supported versions, the administrator can enable ChibiGeo for everyone on the server. ZeitFlow UG operates both Dawarich and ChibiGeo. Guest access does not require a separate user account. Skipping or closing the setup step leaves guest access off. This choice does not disable a separately configured provider.
+
+When enabled, Dawarich sends coordinates for address lookups and search text with any relevant search area or nearby coordinates for place searches. New tracking points and manually added places can trigger automatic requests. Processing older data and imports requires a separate administrator action. ChibiGeo uses a persistent installation ID, a credential digest and usage counters to authenticate the server, enforce limits and prevent abuse.
+
+The geocoder runs in Germany. Traffic passes through Cloudflare, which can process requests outside the EU/EEA. See [ChibiGeo’s privacy policy](https://chibigeo.com/privacy-policy/) for data handling, retention and deletion requests. Members can see the provider under **Settings → Integrations**. The administrator can stop new guest requests in **Instance settings**. Turning access off leaves the installation identity and previously saved results on the server and does not request deletion at ChibiGeo.
 
 ## 1. Controller
 
@@ -122,6 +130,7 @@ Effective **2026-09-02**. Contact for all privacy matters: **hi@dawarich.app**.
 
 | When          | What          |
 | ------------- | ------------- |
+| 2027-01-01    | Clarified optional transfers from self-hosted servers to ChibiGeo and how administrators can stop them. |
 | 2026-09-02    | Removed Simple Analytics. Traffic statistics now come only from self-hosted Rybbit, so one processor fewer receives anything and no analytics data leaves our own infrastructure |
 | 2026-09-02    | Google Ads now loads denied-by-default under Google Consent Mode; disclosed the cookieless request it still sends before consent and the ad-click identifier passed to `my.dawarich.app` in the URL, and added a one-click control to withdraw or reconsider. Corrected the description of Rybbit, which stores a visitor ID rather than being cookieless, and recorded that it is self-hosted and adds no processor. No new purposes or processors |
 | 2026-08-12    | Added Partnero as a processor for affiliate-referral attribution, and the affiliate cookie to the cookie table |
