@@ -130,9 +130,3 @@ Make sure all of them are running. Since 1.17.0 there is no separate `dawarich_s
 
 If  you're running Dawarich on an ARM64 server check out the [Moving to PostGIS](./maintenance/moving-to-postgis.md) guide to find suitable database images.
 :::
-
-:::warning
-
-Although the `docker` directory contains `docker-compose.production.yml` file, it's not yet recommended to use. Use the `docker-compose.yml` file instead, with the `production` environment.
-
-:::
