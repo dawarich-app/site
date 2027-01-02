@@ -136,6 +136,19 @@ export function buildDayIndex(points, paths) {
     }
   }
 
+  // Raw points (Records.json, phone rawSignals) make a day of their own with no
+  // entries; the map draws the points themselves.
+  for (const p of points) {
+    if (p.type !== 'location_record') continue;
+    const key = isoToLocalDateKey(p.timestamp);
+    if (!key) continue;
+    const day = ensureDay(key);
+    day.bounds = expandBounds(day.bounds, p.lat, p.lng);
+    const t = new Date(p.timestamp).getTime();
+    if (day._firstTs === null || t < day._firstTs) day._firstTs = t;
+    if (day._lastTs === null || t > day._lastTs) day._lastTs = t;
+  }
+
   for (const path of paths) {
     const key = isoToLocalDateKey(path.startTimestamp);
     if (!key) continue;
