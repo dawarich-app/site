@@ -20,13 +20,13 @@ After creating the first administrator on a new server without a provider, choos
 - **Skip** leaves access off. Administrators will see a setup link in map search. Closing the page has the same effect.
 - **Disable** leaves access off and hides the reminder.
 
-On an existing installation, open **Instance settings → Geocoding** to choose or change providers. Upgrading does not enroll your server. An environment variable that selects a provider takes precedence over a provider saved in settings. Check the shared map matching connection too. Saving a replacement provider disables guest access. Removing it later requires a fresh decision.
+On an existing installation, open **Instance settings → Geocoding** to choose or change providers. Upgrading does not enroll your server. An environment variable that selects a provider takes precedence over a provider saved in settings. Check the shared map matching connection too. Saving another provider in settings or starting the web server or worker with another provider configured disables guest access and stops any history run. Removing the provider later leaves guest access off until an administrator enables it again.
 
 ### What gets sent
 
 Tell the people using your server before enabling access. ChibiGeo receives coordinates for address lookups, search text with optional nearby coordinates or a search area, and a persistent installation ID. The geocoder runs in Germany. Cloudflare can handle traffic outside the EU/EEA. Read the [privacy policy](https://chibigeo.com/privacy-policy/) and [terms](https://chibigeo.com/terms-and-conditions/). Members can check the provider under **Settings → Integrations**.
 
-New tracking data and places added manually can trigger background lookups. For older data, open **Geocode history with ChibiGeo** in Instance settings. Choose a user, points or places, and up to 10,000 records. Including imports, restored data and records of unknown origin requires a separate checkbox. The selection is fixed when you start. You can stop the run from the same page. Requests already sent cannot be recalled.
+Dawarich can look up addresses automatically for new tracking points and for new places without an address created when you manually add a confirmed visit. Creating a place directly in **Places** does not trigger a guest lookup. For older data, open **Geocode history with ChibiGeo** in Instance settings. Choose a user, points or places, and up to 10,000 records. Including imports, restored data and records of unknown origin requires a separate checkbox. Places with a saved address are excluded even when you include imports. The selection is fixed when you start. You can stop the run from the same page. Requests already sent cannot be recalled.
 
 ### Limits and recovery
 
