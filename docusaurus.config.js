@@ -263,6 +263,10 @@ const config = {
                 label: 'Tax Residency Day Counter',
               },
               {
+                to: '/passport',
+                label: 'Travel Passport',
+              },
+              {
                 to: '/poster-studio',
                 label: 'Map Poster Studio',
               },

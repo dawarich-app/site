@@ -4,6 +4,19 @@ This is the source code for the website of the [Dawarich](https://dawarich.app) 
 
 This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
 
+### Travel Passport
+
+The public demo at `/passport/` is a static React page in `src/pages/passport`.
+Its sample years, places and tickets are fictional. It requires no session,
+location data or API call. The app's public Cloud passports link here.
+Keep the map highlights and example stamp list in sync. The emblem and
+leather texture come from Dawarich's Wrapped assets. The SVG map uses
+the app's Natural Earth boundaries simplified to 0.5 degrees.
+
+Edit the copy in `src/i18n/content/<locale>/pages/passport.json`. Check
+`npm run i18n:validate` and `npm test -- src/pages/passport`. The app's
+privacy rules and aggregation are documented in [the contributor notes](contributing/wrapped-passport.md).
+
 ### Press resources and footer
 
 The public press kit is at `/press-kit`. Its page source is `src/pages/press-kit/`; it uses the original app logo and icon, light and dark logo variants, horizontal wordmarks, product screenshots, and founder portraits in `static/img/`. The additional downloadable logo files live in `static/img/press-kit/` and come from the project's existing brand assets. Update the page when those assets or the company facts change.

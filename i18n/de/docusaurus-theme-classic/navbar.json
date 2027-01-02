@@ -79,6 +79,10 @@
     "message": "Tage für die steuerliche Ansässigkeit zählen",
     "description": "Navbar item with label Tax Residency Day Counter"
   },
+  "item.label.Travel Passport": {
+    "message": "Reisepass",
+    "description": "Navbar item with label Travel Passport"
+  },
   "item.label.Map Poster Studio": {
     "message": "Kartenposter-Studio",
     "description": "Navbar item with label Map Poster Studio"

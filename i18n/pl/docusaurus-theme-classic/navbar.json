@@ -79,6 +79,10 @@
     "message": "Licznik dni rezydencji podatkowej",
     "description": "Navbar item with label Tax Residency Day Counter"
   },
+  "item.label.Travel Passport": {
+    "message": "Paszport podróży",
+    "description": "Navbar item with label Travel Passport"
+  },
   "item.label.Map Poster Studio": {
     "message": "Studio plakatów z mapą",
     "description": "Navbar item with label Map Poster Studio"
